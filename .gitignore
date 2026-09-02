@@ -1,0 +1,42 @@
+node_modules/
+dist/
+build/
+coverage/
+.turbo/
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
+
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+infra/osrm/data/
+infra/**/pgdata/
+*.osm.pbf
+*.osrm*
+
+# данные спайков: карты и подготовленные индексы весят сотни мегабайт
+spikes/**/data/
+
+# Состояние проверочного сценария order-e2e между запусками
+.order-e2e-state.json
+
+# Python & Java build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+target/
+*.class
+*.jar
+.stand/
