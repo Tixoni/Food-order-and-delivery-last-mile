@@ -1,0 +1,891 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+"""
+Результат перевода блюда в стоп-лист или обратно
+"""
+type AvailabilityResult {
+  """
+  Ложь означает, что блюдо уже было в этом состоянии
+  """
+  changed: Boolean!
+  isAvailable: Boolean!
+  itemId: ID!
+}
+
+"""
+Экран курьера: он сам, предложение и текущая доставка
+"""
+type CourierDashboard {
+  courier: CourierProfile!
+  delivery: DeliveryTask
+  offer: CourierOffer
+  position: CourierLocation
+}
+
+"""
+Позиция курьера с временем получения
+"""
+type CourierLocation {
+  at: String!
+  latitude: Float!
+  longitude: Float!
+}
+
+"""
+Предложение заказа курьеру (DLV-4)
+"""
+type CourierOffer {
+  delivery: DeliveryTask!
+
+  """
+  До какого времени нужно ответить
+  """
+  expiresAt: String!
+  id: ID!
+
+  """
+  Номер попытки: 2 — заказ уже предлагали другому
+  """
+  sequence: Int!
+}
+
+"""
+Новая позиция курьера заказа
+"""
+type CourierPositionUpdate {
+  at: String!
+  latitude: Float!
+  longitude: Float!
+  orderId: ID!
+}
+
+"""
+Курьер
+"""
+type CourierProfile {
+  fullName: String!
+  id: ID!
+
+  """
+  offline — не на смене, available — свободен, assigned — предложен заказ, busy — везёт
+  """
+  status: String!
+
+  """
+  foot, bike, car
+  """
+  vehicleType: String!
+}
+
+"""
+Курьеру что-то предложили или доставка изменилась — перечитать экран
+"""
+type CourierSignal {
+  at: String!
+  kind: String!
+  orderId: ID!
+}
+
+"""
+Кто вошёл в систему
+"""
+type CurrentUserView {
+  email: String
+  id: ID!
+  name: String
+
+  """
+  Ресторан сотрудника
+  """
+  restaurantId: String
+
+  """
+  Роли: client, manager, kitchen, courier, operator, admin
+  """
+  roles: [String!]!
+}
+
+"""
+Маршрут от ресторана до клиента по дорогам (DLV-6)
+"""
+type DeliveryRoute {
+  """
+  Длина пути по дорогам, метры
+  """
+  distanceMeters: Int!
+
+  """
+  Упрощённая линия для карты
+  """
+  path: [GeoPoint!]!
+}
+
+"""
+Доставка глазами курьера: откуда, куда, кому
+"""
+type DeliveryTask {
+  """
+  Телефон клиента — только после того, как курьер принял заказ
+  """
+  contactPhone: String
+  dropoff: GeoPoint!
+  dropoffAddress: String
+  id: ID!
+  orderId: ID!
+  orderNumber: Int
+  pickedUpAt: String
+  pickup: GeoPoint!
+
+  """
+  Когда заказ будет готов
+  """
+  readyAt: String
+
+  """
+  Ресторан — из каталога: шлюз склеивает ответы сервисов
+  """
+  restaurant: Restaurant
+  restaurantId: ID
+
+  """
+  Нет — маршрутизатор недоступен: карта рисует прямую
+  """
+  route: DeliveryRoute
+
+  """
+  PENDING, ASSIGNED, PICKED_UP, DELIVERED, CANCELLED
+  """
+  status: String!
+}
+
+"""
+Зона доставки ресторана (ADM-1)
+"""
+type DeliveryZone {
+  """
+  Стоимость доставки по этой зоне, копейки
+  """
+  deliveryFee: Int!
+  id: ID!
+  isActive: Boolean!
+
+  """
+  Минимальная сумма заказа по этой зоне, копейки
+  """
+  minOrderAmount: Int!
+  name: String!
+  restaurantId: ID!
+
+  """
+  Замкнутый контур области
+  """
+  ring: [ZonePoint!]!
+}
+
+"""
+Зона доставки, в которую попал адрес клиента
+"""
+type DeliveryZoneRef {
+  id: ID!
+  name: String!
+}
+
+"""
+Точка на карте
+"""
+type GeoPoint {
+  latitude: Float!
+  longitude: Float!
+}
+
+"""
+Вариант модификатора: размер, добавка
+"""
+type ItemOption {
+  id: ID!
+  isAvailable: Boolean!
+  name: String!
+
+  """
+  Надбавка к цене блюда, копейки; может быть отрицательной
+  """
+  priceDelta: Int!
+}
+
+"""
+Меню ресторана, сгруппированное по категориям (CAT-2)
+"""
+type Menu {
+  categories: [MenuSection!]!
+  restaurantId: ID!
+}
+
+"""
+Категория меню — для панели менеджера, включая скрытые
+"""
+type MenuCategory {
+  id: ID!
+
+  """
+  Ложь — категория скрыта из меню клиента
+  """
+  isActive: Boolean!
+  name: String!
+  restaurantId: ID!
+  sortOrder: Int!
+}
+
+"""
+Блюдо меню
+"""
+type MenuItem {
+  calories: Int
+  categoryId: ID!
+  composition: String
+  description: String
+  id: ID!
+  imageUrl: String
+
+  """
+  Ложь означает стоп-лист (CAT-4)
+  """
+  isAvailable: Boolean!
+  name: String!
+  optionGroups: [OptionGroup!]!
+
+  """
+  Цена без модификаторов, копейки
+  """
+  price: Int!
+  weightGrams: Int
+}
+
+"""
+Раздел меню: категория и её блюда
+"""
+type MenuSection {
+  id: ID!
+  items: [MenuItem!]!
+  name: String!
+}
+
+"""
+Группа модификаторов в редакторе (CAT-3)
+"""
+input ModifierGroupInput {
+  isRequired: Boolean!
+  maxSelect: Int!
+  minSelect: Int!
+  name: String!
+  options: [ModifierOptionInput!]!
+  selectionType: SelectionType!
+}
+
+"""
+Вариант модификатора в редакторе
+"""
+input ModifierOptionInput {
+  isAvailable: Boolean
+  name: String!
+
+  """
+  Надбавка, копейки; может быть отрицательной
+  """
+  priceDelta: Int!
+}
+
+type Mutation {
+  """
+  Принять предложение в срок (DLV-4)
+  """
+  acceptOffer(id: ID!): DeliveryTask!
+
+  """
+  Отменить заказ до начала готовки (ORD-5)
+  """
+  cancelOrder(id: ID!, reason: String): Order!
+
+  """Отмена заказа оператором (ADM-3, ORD-6)"""
+  cancelOrderByOperator(id: ID!, reason: String!, refundAmount: Int): Order!
+
+  """
+  Принять заказ с временем готовки (KIT-2)
+  """
+  confirmOrder(cookingMinutes: Int!, id: ID!): Order!
+
+  """
+  Вручил заказ клиенту (DLV-5)
+  """
+  markDelivered(deliveryId: ID!): DeliveryTask!
+
+  """
+  Заказ готов к выдаче (KIT-4)
+  """
+  markOrderReady(id: ID!): Order!
+
+  """
+  Забрал заказ в ресторане (DLV-5)
+  """
+  markPickedUp(deliveryId: ID!): DeliveryTask!
+
+  """
+  Оформить заказ (ORD-1, ORD-4)
+  """
+  placeOrder(input: PlaceOrderInput!): PlaceOrderResult!
+
+  """
+  Зарегистрировать ресторан (ADM-2)
+  """
+  registerRestaurant(input: RegisterRestaurantInput!): RestaurantDetails!
+
+  """
+  Отказаться — заказ уйдёт следующему курьеру
+  """
+  rejectOffer(id: ID!): Boolean!
+
+  """
+  Отклонить заказ с причиной (KIT-3)
+  """
+  rejectOrder(id: ID!, reason: String!): Order!
+
+  """
+  Убрать блюдо из меню (история сохраняется)
+  """
+  removeMenuItem(itemId: ID!, restaurantId: ID!): Boolean!
+
+  """
+  Заменить модификаторы блюда (CAT-3)
+  """
+  replaceModifiers(groups: [ModifierGroupInput!]!, itemId: ID!, restaurantId: ID!): MenuItem!
+
+  """
+  Создать или изменить зону доставки (ADM-1)
+  """
+  saveDeliveryZone(input: SaveDeliveryZoneInput!): DeliveryZone!
+
+  """
+  Создать, переименовать или скрыть категорию
+  """
+  saveMenuCategory(input: SaveMenuCategoryInput!): MenuCategory!
+
+  """
+  Создать или изменить блюдо (CAT-5)
+  """
+  saveMenuItem(input: SaveMenuItemInput!): MenuItem!
+
+  """
+  На смену и со смены (DLV-1)
+  """
+  setCourierShift(onShift: Boolean!): CourierProfile!
+
+  """
+  Убрать блюдо из продажи или вернуть (CAT-4)
+  """
+  setMenuItemAvailability(
+    isAvailable: Boolean!
+    itemId: ID!
+    reason: String
+    restaurantId: ID!
+  ): AvailabilityResult!
+
+  """
+  Координата курьера — раз в 5–10 с (DLV-2)
+  """
+  updateCourierLocation(accuracy: Float, latitude: Float!, longitude: Float!): Boolean!
+
+  """
+  Изменить сведения о ресторане (ADM-2)
+  """
+  updateRestaurant(
+    input: RegisterRestaurantInput!
+    isActive: Boolean
+    restaurantId: ID!
+  ): RestaurantDetails!
+}
+
+"""
+Группа модификаторов блюда (CAT-3)
+"""
+type OptionGroup {
+  id: ID!
+  isRequired: Boolean!
+  maxSelect: Int!
+  minSelect: Int!
+  name: String!
+  options: [ItemOption!]!
+  selectionType: SelectionType!
+}
+
+"""Заказ в очереди оператора"""
+type OperatorOrder {
+  attentionReason: String
+  order: Order!
+}
+
+"""
+Заказ (ORD-1, ORD-7, TRK-1)
+"""
+type Order {
+  addressText: String!
+  amounts: OrderAmounts!
+
+  """
+  Может ли клиент отменить заказ сам (ORD-5) — решает сервис заказов
+  """
+  canCancel: Boolean!
+  cancelComment: String
+  cancelReason: String
+  cancelledAt: String
+  comment: String
+  confirmedAt: String
+  deliveredAt: String
+
+  """
+  Время готовки, названное кухней, минуты
+  """
+  expectedCookingMin: Int
+  id: ID!
+  lines: [OrderLine!]!
+
+  """
+  Номер заказа для людей: его называют по телефону
+  """
+  orderNumber: Int!
+  pickedUpAt: String
+  placedAt: String!
+  readyAt: String
+
+  """
+  KIT-5: до какого времени ресторан должен принять заказ — в очереди кухни
+  """
+  respondBy: String
+
+  """
+  Ресторан — из каталога; шлюз склеивает ответы двух сервисов
+  """
+  restaurant: Restaurant
+  restaurantId: ID!
+
+  """
+  Код статуса: CREATED, PENDING_PAYMENT, … DELIVERED, CANCELLED
+  """
+  status: String!
+}
+
+"""
+Адрес доставки
+"""
+input OrderAddressInput {
+  latitude: Float!
+  longitude: Float!
+  text: String!
+}
+
+"""
+Суммы заказа, копейки
+"""
+type OrderAmounts {
+  delivery: Int!
+  discount: Int!
+  items: Int!
+  service: Int!
+  total: Int!
+}
+
+"""
+Где курьер заказа (TRK-2)
+"""
+type OrderCourierPosition {
+  dropoff: GeoPoint!
+  orderId: ID!
+  pickup: GeoPoint!
+
+  """
+  Нет — курьер ещё не назначен или его позиция устарела
+  """
+  position: CourierLocation
+
+  """
+  Нет — маршрутизатор недоступен: карта рисует прямую
+  """
+  route: DeliveryRoute
+
+  """
+  Статус доставки
+  """
+  status: String!
+}
+
+"""
+Позиция оформляемого заказа. Цену назначает сервер (ORD-2)
+"""
+input OrderItemInput {
+  itemId: ID!
+  quantity: Int!
+  selections: [OrderSelectionInput!]
+}
+
+"""
+Позиция заказа: снимок названия и цены на момент оформления
+"""
+type OrderLine {
+  lineTotal: Int!
+  menuItemId: ID!
+  name: String!
+  options: [OrderLineOption!]!
+  quantity: Int!
+  unitPrice: Int!
+}
+
+"""
+Выбранный вариант модификатора — снимок на момент оформления
+"""
+type OrderLineOption {
+  name: String!
+  optionId: ID!
+  priceDelta: Int!
+}
+
+"""
+Выбор в группе модификаторов
+"""
+input OrderSelectionInput {
+  groupId: ID!
+  optionIds: [ID!]!
+}
+
+"""
+Переход статуса заказа
+"""
+type OrderTransition {
+  """
+  Кто перевёл: CUSTOMER, RESTAURANT, COURIER, OPERATOR, SYSTEM
+  """
+  actorType: String!
+  at: String!
+  from: String
+  reason: String
+  to: String!
+}
+
+"""
+Статус заказа изменился (NTF-1)
+"""
+type OrderUpdate {
+  at: String!
+  orderId: ID!
+  previousStatus: String
+  restaurantId: ID!
+  status: String!
+}
+
+"""
+Оформление заказа (ORD-1)
+"""
+input PlaceOrderInput {
+  address: OrderAddressInput!
+  comment: String
+  contactPhone: String
+
+  """
+  Ключ идемпотентности: создаётся один раз на попытку оформления, повтор формы — тот же заказ
+  """
+  idempotencyKey: String!
+  items: [OrderItemInput!]!
+  restaurantId: ID!
+}
+
+"""
+Результат оформления
+"""
+type PlaceOrderResult {
+  order: Order!
+
+  """
+  Истина — заказ с этим ключом уже был, возвращён прежний (ORD-4)
+  """
+  replayed: Boolean!
+}
+
+type Query {
+  """
+  Экран курьера: смена, предложение, доставка
+  """
+  courierDashboard: CourierDashboard!
+
+  """
+  Позиция курьера заказа (TRK-2)
+  """
+  courierPosition(orderId: ID!): OrderCourierPosition!
+
+  """
+  Зоны доставки ресторана (ADM-1)
+  """
+  deliveryZones(restaurantId: ID!): [DeliveryZone!]!
+
+  """
+  Очередь кухни: принять, готовить, отдать (KIT-1)
+  """
+  kitchenQueue(restaurantId: ID): [Order!]!
+
+  """
+  Кто вошёл в систему
+  """
+  me: CurrentUserView
+
+  """
+  Меню ресторана, сгруппированное по категориям (CAT-2)
+  """
+  menu(includeUnavailable: Boolean! = false, restaurantId: ID!): Menu!
+
+  """
+  Категории меню ресторана (CAT-5)
+  """
+  menuCategories(restaurantId: ID!): [MenuCategory!]!
+
+  """
+  Мои заказы (ORD-7)
+  """
+  myOrders(limit: Int! = 20, offset: Int! = 0): [Order!]!
+
+  """
+  Заказ по идентификатору (TRK-1)
+  """
+  order(id: ID!): Order!
+
+  """Поиск заказов и очередь оператора (ADM-3)"""
+  operatorOrders(attention: Boolean! = false, limit: Int! = 25, number: Int, offset: Int! = 0, status: String): [OperatorOrder!]!
+
+  """
+  Переходы статусов заказа
+  """
+  orderTransitions(id: ID!): [OrderTransition!]!
+
+  """
+  Ресторан по идентификатору
+  """
+  restaurant(id: ID!): Restaurant
+
+  """
+  Список действующих ресторанов
+  """
+  restaurants(page: Int! = 1, pageSize: Int! = 20): RestaurantPage!
+
+  """
+  Рестораны, доставляющие по адресу (CAT-1)
+  """
+  restaurantsNearby(latitude: Float!, limit: Int! = 50, longitude: Float!): [RestaurantOffer!]!
+
+  """
+  История стоп-листа ресторана
+  """
+  stopList(limit: Int! = 50, restaurantId: ID!): [StopListEntry!]!
+}
+
+"""
+Регистрация ресторана администратором (ADM-2)
+"""
+input RegisterRestaurantInput {
+  addressText: String
+  avgCookingTimeMin: Int
+  deliveryFeeBase: Int
+  description: String
+  location: ZonePointInput
+  minOrderAmount: Int
+  name: String!
+  phone: String
+  timeZone: String
+}
+
+"""
+Ресторан в списке
+"""
+type Restaurant {
+  """
+  Среднее время приготовления, минуты
+  """
+  avgCookingTimeMin: Int!
+
+  """
+  Стоимость доставки, копейки
+  """
+  deliveryFee: Int!
+  id: ID!
+
+  """
+  Минимальная сумма заказа, копейки
+  """
+  minOrderAmount: Int!
+  name: String!
+}
+
+"""
+Полные сведения о ресторане — для администратора
+"""
+type RestaurantDetails {
+  addressText: String
+  avgCookingTimeMin: Int!
+  deliveryFee: Int!
+  description: String
+  id: ID!
+  isActive: Boolean!
+
+  """
+  Где находится ресторан
+  """
+  location: ZonePoint
+  minOrderAmount: Int!
+  name: String!
+  phone: String
+  timeZone: String!
+}
+
+"""
+Ресторан, доставляющий по указанному адресу (CAT-1)
+"""
+type RestaurantOffer {
+  """
+  Среднее время приготовления, минуты
+  """
+  avgCookingTimeMin: Int!
+
+  """
+  Стоимость доставки, копейки
+  """
+  deliveryFee: Int!
+  id: ID!
+
+  """
+  Минимальная сумма заказа, копейки
+  """
+  minOrderAmount: Int!
+  name: String!
+  zone: DeliveryZoneRef!
+}
+
+"""
+Страница списка ресторанов
+"""
+type RestaurantPage {
+  items: [Restaurant!]!
+  page: Int!
+  pageSize: Int!
+  total: Int!
+}
+
+"""
+Сохранение зоны доставки: без id создаётся новая
+"""
+input SaveDeliveryZoneInput {
+  deliveryFee: Int
+  id: ID
+  isActive: Boolean
+  minOrderAmount: Int
+  name: String
+  restaurantId: ID!
+  ring: [ZonePointInput!]
+}
+
+"""
+Сохранение категории: без id создаётся новая
+"""
+input SaveMenuCategoryInput {
+  id: ID
+  isActive: Boolean
+  name: String
+  restaurantId: ID!
+  sortOrder: Int
+}
+
+"""
+Сохранение блюда: без id создаётся новое (CAT-5)
+"""
+input SaveMenuItemInput {
+  calories: Int
+  categoryId: ID
+  composition: String
+  description: String
+  id: ID
+  imageUrl: String
+  name: String
+
+  """
+  Цена в копейках
+  """
+  price: Int
+  restaurantId: ID!
+  weightGrams: Int
+}
+
+"""
+single — выбрать ровно один вариант, multiple — несколько
+"""
+enum SelectionType {
+  multiple
+  single
+}
+
+"""
+Запись журнала стоп-листа
+"""
+type StopListEntry {
+  id: ID!
+
+  """
+  Истина — блюдо всё ещё в стоп-листе
+  """
+  isActive: Boolean!
+  menuItemId: ID!
+
+  """
+  Сколько минут блюдо отсутствовало в продаже
+  """
+  outageMinutes: Int!
+  reason: String
+  restoredAt: String
+
+  """
+  Когда блюдо убрали из продажи
+  """
+  stoppedAt: String!
+}
+
+type Subscription {
+  """
+  Позиция курьера
+  """
+  courierPositionUpdated(orderId: ID!): CourierPositionUpdate!
+
+  """
+  Событие для курьера
+  """
+  courierUpdated: CourierSignal!
+
+  """
+  Очередь кухни изменилась
+  """
+  kitchenQueueChanged(restaurantId: ID): OrderUpdate!
+
+  """
+  Статус заказа изменился
+  """
+  orderUpdated(orderId: ID!): OrderUpdate!
+}
+
+"""
+Точка контура зоны доставки
+"""
+type ZonePoint {
+  latitude: Float!
+  longitude: Float!
+}
+
+"""
+Точка контура, пришедшая из редактора карты
+"""
+input ZonePointInput {
+  latitude: Float!
+  longitude: Float!
+}
