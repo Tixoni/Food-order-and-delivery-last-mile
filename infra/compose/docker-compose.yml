@@ -373,9 +373,9 @@ services:
 
   payment:
     build:
-      context: ../..
-      dockerfile: apps/payment/Dockerfile
-    image: food-delivery/payment:local
+      context: ../../apps/payment
+      dockerfile: Dockerfile
+    image: last-mile-delivery/payment-py:local
     container_name: fd-payment
     profiles: ["apps", "full"]
     restart: unless-stopped
@@ -442,9 +442,9 @@ services:
 
   delivery:
     build:
-      context: ../..
-      dockerfile: apps/delivery/Dockerfile
-    image: food-delivery/delivery:local
+      context: ../../apps/delivery
+      dockerfile: Dockerfile
+    image: last-mile-delivery/delivery-py:local
     container_name: fd-delivery
     profiles: ["apps", "full"]
     restart: unless-stopped
