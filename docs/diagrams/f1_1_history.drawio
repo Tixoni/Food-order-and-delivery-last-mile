@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-20T22:50:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="d1" name="Эволюция доставки в РФ в XXI веке">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="380" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="" style="endArrow=classic;html=1;strokeColor=#222222;strokeWidth=2.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="48" as="sourcePoint" />
+            <mxPoint x="1075" y="48" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c3" value="&lt;b&gt;2000-е&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f3f5;strokeColor=#495057;strokeWidth=2;fontFamily=Arial;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="62" y="26" width="168" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;i&gt;Почта и B2B-курьеры&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#495057;" vertex="1" parent="1">
+          <mxGeometry x="22" y="74" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="• «Почта России», СДЭК (2000)&lt;br/&gt;• Ozon (1998), Wildberries (2004)&lt;br/&gt;• Оплата при получении" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=8;fillColor=#ffffff;strokeColor=#495057;strokeWidth=1.4;fontFamily=Arial;fontSize=12;lineSpacing=1.45;" vertex="1" parent="1">
+          <mxGeometry x="22" y="108" width="248" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="" style="rounded=1;arcSize=50;fillColor=#495057;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="23" y="118" width="5" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="&lt;b&gt;Ручная диспетчеризация&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f3f5;strokeColor=#495057;strokeWidth=1.5;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="282" width="232" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;2010-е&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3effc;strokeColor=#1d4ed8;strokeWidth=2;fontFamily=Arial;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="330" y="26" width="168" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;i&gt;Сети ПВЗ и агрегаторы&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#1d4ed8;" vertex="1" parent="1">
+          <mxGeometry x="290" y="74" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="• Сети ПВЗ СДЭК и Boxberry&lt;br/&gt;• 2019: «Яндекс Лавка», агрегаторы&lt;br/&gt;• Введение НПД (самозанятые)" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=8;fillColor=#ffffff;strokeColor=#1d4ed8;strokeWidth=1.4;fontFamily=Arial;fontSize=12;lineSpacing=1.45;" vertex="1" parent="1">
+          <mxGeometry x="290" y="108" width="248" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="" style="rounded=1;arcSize=50;fillColor=#1d4ed8;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="291" y="118" width="5" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="&lt;b&gt;Учётные системы и трекинг&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3effc;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="298" y="282" width="232" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="&lt;b&gt;2020–2022&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#c2410c;strokeWidth=2;fontFamily=Arial;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="598" y="26" width="168" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="&lt;i&gt;Экспресс за 15–30 мин&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#c2410c;" vertex="1" parent="1">
+          <mxGeometry x="558" y="74" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="• Рост e-commerce (+57 % в 2020)&lt;br/&gt;• Бум дарксторов; консолидация (2022)&lt;br/&gt;• Одиночные курьерские рейсы" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=8;fillColor=#ffffff;strokeColor=#c2410c;strokeWidth=1.4;fontFamily=Arial;fontSize=12;lineSpacing=1.45;" vertex="1" parent="1">
+          <mxGeometry x="558" y="108" width="248" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="" style="rounded=1;arcSize=50;fillColor=#c2410c;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="559" y="118" width="5" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="&lt;b&gt;Автоназначение 1-к-1&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#c2410c;strokeWidth=1.5;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="566" y="282" width="232" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="&lt;b&gt;2023 — н. в.&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f4ea;strokeColor=#15803d;strokeWidth=2;fontFamily=Arial;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="866" y="26" width="168" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="&lt;i&gt;Экосистемы и алгоритмы&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#15803d;" vertex="1" parent="1">
+          <mxGeometry x="826" y="74" width="248" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="• 91,2 % — своя логистика платформ&lt;br/&gt;• 11,5–13,4 трлн руб.; &gt;226 тыс. ПВЗ&lt;br/&gt;• 289-ФЗ (с 01.10.2026)" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=14;spacingRight=8;fillColor=#ffffff;strokeColor=#15803d;strokeWidth=1.4;fontFamily=Arial;fontSize=12;lineSpacing=1.45;" vertex="1" parent="1">
+          <mxGeometry x="826" y="108" width="248" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="" style="rounded=1;arcSize=50;fillColor=#15803d;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="827" y="118" width="5" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="&lt;b&gt;Пакетная маршрутизация&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6f4ea;strokeColor=#15803d;strokeWidth=1.5;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="834" y="282" width="232" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="&lt;b&gt;Уровень автоматизации доставки&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350" y="244" width="400" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" value="" style="endArrow=classic;html=1;strokeColor=#444444;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c7" target="c12">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c25" value="" style="endArrow=classic;html=1;strokeColor=#444444;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c12" target="c17">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c26" value="" style="endArrow=classic;html=1;strokeColor=#444444;strokeWidth=1.6;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c17" target="c22">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
