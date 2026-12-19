@@ -1,0 +1,337 @@
+name: Проверка кода
+
+# Запускается на каждое изменение в ветках практики (main, impl/python, impl/java)
+# и на каждый запрос слияния. Состав проверок определяется автоматически
+# по структуре сервисов в проверяемой ветке.
+
+on:
+  push:
+    branches: [main, impl/python, impl/java]
+  pull_request:
+    branches: [main, impl/python, impl/java]
+
+# Новый запуск отменяет предыдущий для той же ветки: проверять устаревший
+# код бессмысленно, а ресурсы расходуются.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ─────────────────────────────────────────────────────────────
+  # Определение стека переносимых сервисов в проверяемой ветке:
+  #   main        → TypeScript/NestJS (apps/delivery/package.json)
+  #   impl/python → Python 3.12 (apps/delivery/requirements-dev.txt)
+  #   impl/java   → Java 21 / Maven (apps/delivery/pom.xml)
+  # ─────────────────────────────────────────────────────────────
+  detect:
+    name: Определение стека ветки
+    runs-on: ubuntu-latest
+    outputs:
+      ts_full: ${{ steps.check.outputs.ts_full }}
+      python: ${{ steps.check.outputs.python }}
+      java: ${{ steps.check.outputs.java }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        run: |
+          echo "ts_full=$(test -f apps/delivery/package.json && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "python=$(test -f apps/delivery/requirements-dev.txt && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "java=$(test -f apps/delivery/pom.xml && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+  # ─────────────────────────────────────────────────────────────
+  # Проверка базовой TS-платформы (ветка main): оформление, правила, типы, тесты.
+  # ─────────────────────────────────────────────────────────────
+  quality:
+    name: TS — оформление, правила и тесты
+    needs: detect
+    if: needs.detect.outputs.ts_full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Установка Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Установка зависимостей
+        run: npm ci
+
+      - name: Проверка оформления
+        run: npm run format:check
+
+      - name: Проверка правил кода
+        run: npm run lint
+
+      - name: Сборка
+        run: npm run build
+
+      - name: Сборка клиентского приложения
+        run: npm run build -w @food-delivery/web
+
+      - name: Тесты
+        run: npm test
+
+      - name: Отчёт о покрытии
+        run: npm run test:cov
+
+      - name: Сохранение отчёта о покрытии
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: |
+            packages/*/coverage/
+            apps/*/coverage/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  # ─────────────────────────────────────────────────────────────
+  # Проверка миграций на чистой базе (ветка main).
+  # ─────────────────────────────────────────────────────────────
+  migrations:
+    name: TS — миграции и интеграция БД
+    needs: detect
+    if: needs.detect.outputs.ts_full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: app
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U app -d app"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Создание баз сервисов
+        run: |
+          for db in catalog_db order_db payment_db delivery_db; do
+            PGPASSWORD=app psql -h localhost -U app -d app -c "CREATE DATABASE $db"
+            PGPASSWORD=app psql -h localhost -U app -d "$db" -c "CREATE EXTENSION IF NOT EXISTS postgis"
+            PGPASSWORD=app psql -h localhost -U app -d "$db" -c 'CREATE EXTENSION IF NOT EXISTS "uuid-ossp"'
+          done
+
+      - name: Применение миграций
+        run: npm run db:migrate
+
+      - name: Повторное применение не должно ничего менять
+        run: |
+          output=$(npm run db:migrate 2>&1)
+          echo "$output"
+          if echo "$output" | grep -q "применена"; then
+            echo "ОШИБКА: повторный запуск миграций изменил базу"
+            exit 1
+          fi
+
+      - name: Наполнение тестовыми данными
+        run: npm run db:seed
+
+      - name: Интеграционные тесты заказов на PostgreSQL
+        env:
+          ORDER_DB: order_verify_db
+          MIGRATION_SERVICE: order
+          ORDER_INTEGRATION_DB_URL: postgres://app:app@localhost:5432/order_verify_db
+        run: |
+          PGPASSWORD=app psql -h localhost -U app -d app -c "CREATE DATABASE order_verify_db"
+          PGPASSWORD=app psql -h localhost -U app -d order_verify_db -c "CREATE EXTENSION IF NOT EXISTS postgis"
+          npm run db:migrate
+          npm run build -w @food-delivery/shared
+          npm run build -w @food-delivery/contracts
+          npm run build -w @food-delivery/service-kit
+          npm test -w @food-delivery/order -- order.integration
+
+      - name: Интеграционные тесты платежей на PostgreSQL
+        env:
+          PAYMENT_DB: payment_verify_db
+          MIGRATION_SERVICE: payment
+          PAYMENT_INTEGRATION_DB_URL: postgres://app:app@localhost:5432/payment_verify_db
+        run: |
+          PGPASSWORD=app psql -h localhost -U app -d app -c "CREATE DATABASE payment_verify_db"
+          npm run db:migrate
+          npm test -w @food-delivery/payment -- payment.integration
+
+      - name: Интеграционные тесты доставки на PostgreSQL + PostGIS
+        env:
+          DELIVERY_DB: delivery_verify_db
+          MIGRATION_SERVICE: delivery
+          DELIVERY_INTEGRATION_DB_URL: postgres://app:app@localhost:5432/delivery_verify_db
+        run: |
+          PGPASSWORD=app psql -h localhost -U app -d app -c "CREATE DATABASE delivery_verify_db"
+          PGPASSWORD=app psql -h localhost -U app -d delivery_verify_db -c "CREATE EXTENSION IF NOT EXISTS postgis"
+          npm run db:migrate
+          npm test -w @food-delivery/delivery -- delivery.integration
+
+      - name: Проверка географического запроса
+        run: |
+          PGPASSWORD=app psql -h localhost -U app -d catalog_db -tAc "
+            SELECT CASE WHEN count(*) > 0
+                   THEN 'геозапрос вернул ' || count(*) || ' ресторанов'
+                   ELSE 'ОШИБКА: геозапрос ничего не нашёл' END
+            FROM delivery_zones z JOIN restaurants r ON r.id = z.restaurant_id
+            WHERE ST_Contains(z.area::geometry,
+                              ST_SetSRID(ST_MakePoint(37.6176, 55.7558), 4326)::geometry)
+              AND r.is_active" | tee result.txt
+          grep -q "ОШИБКА" result.txt && exit 1 || true
+
+  # ─────────────────────────────────────────────────────────────
+  # Сборка Docker-образов (ветка main).
+  # ─────────────────────────────────────────────────────────────
+  images:
+    name: TS — сборка образов
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs: [detect, quality]
+    if: needs.detect.outputs.ts_full == 'true'
+
+    strategy:
+      fail-fast: false
+      matrix:
+        service: [gateway, catalog, order, payment, delivery]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Подготовка сборщика образов
+        uses: docker/setup-buildx-action@v3
+
+      - name: Сборка образа ${{ matrix.service }}
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: apps/${{ matrix.service }}/Dockerfile
+          push: false
+          tags: food-delivery/${{ matrix.service }}:ci
+          cache-from: type=gha,scope=${{ matrix.service }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.service }}
+
+  # ─────────────────────────────────────────────────────────────
+  # Проверка процедурной реализации на Python 3.12 (ветка impl/python):
+  # ruff + 72 модульных теста pytest + 22 интеграционных теста миграции 007.
+  # ─────────────────────────────────────────────────────────────
+  python-quality:
+    name: Python 3.12 — ruff и pytest
+    needs: detect
+    if: needs.detect.outputs.python == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Установка Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Проверка apps/delivery (ruff + pytest)
+        working-directory: apps/delivery
+        run: |
+          python -m pip install -r requirements-dev.txt
+          ruff check .
+          pytest --ignore=tests/test_migration.py
+
+      - name: Проверка apps/payment (ruff + pytest)
+        working-directory: apps/payment
+        run: |
+          python -m pip install -r requirements-dev.txt
+          ruff check .
+          pytest
+
+  python-migration:
+    name: Python 3.12 — миграция 007_last_mile.sql (PostGIS)
+    needs: detect
+    if: needs.detect.outputs.python == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: app
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U app -d app"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+
+    env:
+      CHECK_POSTGRES_HOST: localhost
+      CHECK_POSTGRES_PORT: 5432
+      CHECK_POSTGRES_USER: app
+      CHECK_POSTGRES_PASSWORD: app
+      FOOD_DELIVERY_DIR: ${{ github.workspace }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Установка Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Проверка миграции 007_last_mile.sql (22 pytest / 24 проверки)
+        working-directory: apps/delivery
+        run: |
+          python -m pip install -r requirements-dev.txt
+          pytest tests/test_migration.py
+
+  # ─────────────────────────────────────────────────────────────
+  # Проверка ООП-реализации на Java 21 (ветка impl/java):
+  # сборка Maven и 38 модульных тестов JUnit 5.
+  # ─────────────────────────────────────────────────────────────
+  java-quality:
+    name: Java 21 — Maven и JUnit 5
+    needs: detect
+    if: needs.detect.outputs.java == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Установка Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Сборка и тесты apps/delivery (30 JUnit 5)
+        working-directory: apps/delivery
+        run: mvn -B test
+
+      - name: Сборка и тесты apps/payment (8 JUnit 5)
+        working-directory: apps/payment
+        run: mvn -B test
