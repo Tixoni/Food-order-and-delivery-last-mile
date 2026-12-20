@@ -1,0 +1,3947 @@
+{
+  "_type": "Project",
+  "_id": "LM_UML_00001",
+  "name": "LastMile_UML_Classes",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "LM_UML_00002",
+      "_parent": {
+        "$ref": "LM_UML_00001"
+      },
+      "name": "Model",
+      "ownedElements": [
+        {
+          "_type": "UMLClassDiagram",
+          "_id": "LM_UML_00003",
+          "_parent": {
+            "$ref": "LM_UML_00002"
+          },
+          "name": "Диаграмма классов delivery и payment (Java 21)",
+          "defaultDiagram": true,
+          "ownedViews": [
+            {
+              "_type": "UMLPackageView",
+              "_id": "LM_UML_00006",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00004"
+              },
+              "font": "Arial;13;0",
+              "fillColor": "#f7faff",
+              "lineColor": "#2b5b84",
+              "left": 20,
+              "top": 20,
+              "width": 1150,
+              "height": 900
+            },
+            {
+              "_type": "UMLPackageView",
+              "_id": "LM_UML_00007",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00005"
+              },
+              "font": "Arial;13;0",
+              "fillColor": "#fffaf5",
+              "lineColor": "#b45309",
+              "left": 1195,
+              "top": 20,
+              "width": 645,
+              "height": 900
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00009",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00008"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e3effc",
+              "lineColor": "#2b5b84",
+              "left": 155,
+              "top": 56,
+              "width": 250,
+              "height": 152,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00021",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00020"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 38,
+              "top": 248,
+              "width": 158,
+              "height": 76,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00026",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00025"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 206,
+              "top": 248,
+              "width": 158,
+              "height": 76,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00031",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00030"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 374,
+              "top": 248,
+              "width": 158,
+              "height": 76,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00036",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00035"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e3effc",
+              "lineColor": "#2b5b84",
+              "left": 555,
+              "top": 56,
+              "width": 215,
+              "height": 160,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00049",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00048"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e3effc",
+              "lineColor": "#2b5b84",
+              "left": 870,
+              "top": 56,
+              "width": 200,
+              "height": 146,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00060",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00059"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f3e8ff",
+              "lineColor": "#6b21a8",
+              "left": 555,
+              "top": 258,
+              "width": 218,
+              "height": 126,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00070",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00069"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f3e8ff",
+              "lineColor": "#6b21a8",
+              "left": 845,
+              "top": 258,
+              "width": 232,
+              "height": 114,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00078",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00077"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f1f5f9",
+              "lineColor": "#475569",
+              "left": 555,
+              "top": 442,
+              "width": 232,
+              "height": 108,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00086",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00085"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f1f5f9",
+              "lineColor": "#475569",
+              "left": 845,
+              "top": 442,
+              "width": 232,
+              "height": 96,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00092",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00091"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f3e8ff",
+              "lineColor": "#6b21a8",
+              "left": 555,
+              "top": 608,
+              "width": 232,
+              "height": 118,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00102",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00101"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f1f5f9",
+              "lineColor": "#475569",
+              "left": 555,
+              "top": 768,
+              "width": 232,
+              "height": 108,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00110",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00109"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f3e8ff",
+              "lineColor": "#6b21a8",
+              "left": 845,
+              "top": 618,
+              "width": 232,
+              "height": 86,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00115",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00114"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f1f5f9",
+              "lineColor": "#475569",
+              "left": 845,
+              "top": 768,
+              "width": 232,
+              "height": 96,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00121",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00120"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#fff8e1",
+              "lineColor": "#b45309",
+              "left": 145,
+              "top": 384,
+              "width": 215,
+              "height": 72,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00125",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00124"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 46,
+              "top": 502,
+              "width": 192,
+              "height": 86,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00130",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00129"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 256,
+              "top": 502,
+              "width": 224,
+              "height": 126,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00139",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00138"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#fff8e1",
+              "lineColor": "#b45309",
+              "left": 46,
+              "top": 668,
+              "width": 200,
+              "height": 72,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00143",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00142"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 46,
+              "top": 782,
+              "width": 236,
+              "height": 94,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00149",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00148"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f3e8ff",
+              "lineColor": "#6b21a8",
+              "left": 316,
+              "top": 706,
+              "width": 174,
+              "height": 72,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00153",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00152"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00009"
+              },
+              "tail": {
+                "$ref": "LM_UML_00021"
+              },
+              "lineStyle": 0,
+              "points": "117:248;117:226;280:226;280:208"
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00155",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00154"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00009"
+              },
+              "tail": {
+                "$ref": "LM_UML_00026"
+              },
+              "lineStyle": 0,
+              "points": "285:248;285:226;280:226;280:208"
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00157",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00156"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00009"
+              },
+              "tail": {
+                "$ref": "LM_UML_00031"
+              },
+              "lineStyle": 0,
+              "points": "453:248;453:226;280:226;280:208"
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "LM_UML_00161",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00158"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00036"
+              },
+              "tail": {
+                "$ref": "LM_UML_00009"
+              },
+              "lineStyle": 0,
+              "points": "405:132;555:132"
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "LM_UML_00165",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00162"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00036"
+              },
+              "tail": {
+                "$ref": "LM_UML_00049"
+              },
+              "lineStyle": 0,
+              "points": "870:129;770:129"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00167",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00166"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00036"
+              },
+              "tail": {
+                "$ref": "LM_UML_00060"
+              },
+              "lineStyle": 0,
+              "points": "662:258;662:216"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00169",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00168"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00070"
+              },
+              "tail": {
+                "$ref": "LM_UML_00060"
+              },
+              "lineStyle": 0,
+              "points": "773:321;845:315"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00171",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00170"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00078"
+              },
+              "tail": {
+                "$ref": "LM_UML_00060"
+              },
+              "lineStyle": 0,
+              "points": "662:384;662:442"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00173",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00172"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00086"
+              },
+              "tail": {
+                "$ref": "LM_UML_00070"
+              },
+              "lineStyle": 0,
+              "points": "961:372;961:442"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00175",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00174"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00078"
+              },
+              "tail": {
+                "$ref": "LM_UML_00070"
+              },
+              "lineStyle": 0,
+              "points": "845:345;812:345;812:480;787:480"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00177",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00176"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00078"
+              },
+              "tail": {
+                "$ref": "LM_UML_00092"
+              },
+              "lineStyle": 0,
+              "points": "671:608;671:550"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00179",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00178"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00102"
+              },
+              "tail": {
+                "$ref": "LM_UML_00092"
+              },
+              "lineStyle": 0,
+              "points": "671:726;671:768"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00181",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00180"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00115"
+              },
+              "tail": {
+                "$ref": "LM_UML_00110"
+              },
+              "lineStyle": 0,
+              "points": "961:704;961:768"
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "LM_UML_00183",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00182"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00121"
+              },
+              "tail": {
+                "$ref": "LM_UML_00125"
+              },
+              "lineStyle": 0,
+              "points": "142:502;142:478;225:478;225:456"
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "LM_UML_00185",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00184"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00121"
+              },
+              "tail": {
+                "$ref": "LM_UML_00130"
+              },
+              "lineStyle": 0,
+              "points": "330:502;330:478;275:478;275:456"
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "LM_UML_00189",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00186"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00121"
+              },
+              "tail": {
+                "$ref": "LM_UML_00130"
+              },
+              "lineStyle": 0,
+              "points": "418:502;418:420;360:420"
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "LM_UML_00191",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00190"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00139"
+              },
+              "tail": {
+                "$ref": "LM_UML_00143"
+              },
+              "lineStyle": 0,
+              "points": "146:782;146:740"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00193",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00192"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00139"
+              },
+              "tail": {
+                "$ref": "LM_UML_00149"
+              },
+              "lineStyle": 0,
+              "points": "316:722;246:722"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00195",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00194"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00121"
+              },
+              "tail": {
+                "$ref": "LM_UML_00149"
+              },
+              "lineStyle": 0,
+              "points": "490:742;512:742;512:404;360:404"
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00197",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00196"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#fff3e0",
+              "lineColor": "#c2410c",
+              "left": 1295,
+              "top": 56,
+              "width": 425,
+              "height": 130,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00207",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00206"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#ffedd5",
+              "lineColor": "#c2410c",
+              "left": 1244,
+              "top": 236,
+              "width": 136,
+              "height": 44,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00209",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00208"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#ffedd5",
+              "lineColor": "#c2410c",
+              "left": 1388,
+              "top": 236,
+              "width": 128,
+              "height": 44,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00211",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00210"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#ffedd5",
+              "lineColor": "#c2410c",
+              "left": 1524,
+              "top": 236,
+              "width": 118,
+              "height": 44,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00213",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00212"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#ffedd5",
+              "lineColor": "#c2410c",
+              "left": 1650,
+              "top": 236,
+              "width": 132,
+              "height": 44,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00215",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00214"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e3effc",
+              "lineColor": "#2b5b84",
+              "left": 1244,
+              "top": 328,
+              "width": 248,
+              "height": 272,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00237",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00236"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#e6f4ea",
+              "lineColor": "#2e7d32",
+              "left": 1568,
+              "top": 376,
+              "width": 214,
+              "height": 136,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "LM_UML_00246",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00245"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f3e8ff",
+              "lineColor": "#6b21a8",
+              "left": 1244,
+              "top": 662,
+              "width": 256,
+              "height": 186,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00262",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00261"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f1f5f9",
+              "lineColor": "#475569",
+              "left": 1568,
+              "top": 636,
+              "width": 236,
+              "height": 114,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LM_UML_00272",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00271"
+              },
+              "font": "Arial;12;0",
+              "fillColor": "#f1f5f9",
+              "lineColor": "#475569",
+              "left": 1568,
+              "top": 768,
+              "width": 236,
+              "height": 134,
+              "autoResize": true,
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00284",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00283"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00197"
+              },
+              "tail": {
+                "$ref": "LM_UML_00207"
+              },
+              "lineStyle": 0,
+              "points": "1312:236;1312:210;1507:210;1507:186"
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00286",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00285"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00197"
+              },
+              "tail": {
+                "$ref": "LM_UML_00209"
+              },
+              "lineStyle": 0,
+              "points": "1452:236;1452:210;1507:210;1507:186"
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00288",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00287"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00197"
+              },
+              "tail": {
+                "$ref": "LM_UML_00211"
+              },
+              "lineStyle": 0,
+              "points": "1583:236;1583:210;1507:210;1507:186"
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "LM_UML_00290",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00289"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00197"
+              },
+              "tail": {
+                "$ref": "LM_UML_00213"
+              },
+              "lineStyle": 0,
+              "points": "1716:236;1716:210;1507:210;1507:186"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00292",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00291"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00215"
+              },
+              "tail": {
+                "$ref": "LM_UML_00197"
+              },
+              "lineStyle": 0,
+              "points": "1295:121;1218:121;1218:464;1244:464"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00294",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00293"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00237"
+              },
+              "tail": {
+                "$ref": "LM_UML_00215"
+              },
+              "lineStyle": 0,
+              "points": "1492:444;1568:444"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00296",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00295"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00215"
+              },
+              "tail": {
+                "$ref": "LM_UML_00246"
+              },
+              "lineStyle": 0,
+              "points": "1368:662;1368:600"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00298",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00297"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00197"
+              },
+              "tail": {
+                "$ref": "LM_UML_00246"
+              },
+              "lineStyle": 0,
+              "points": "1480:662;1480:624;1532:624;1532:560;1818:560;1818:121;1720:121"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00300",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00299"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00262"
+              },
+              "tail": {
+                "$ref": "LM_UML_00246"
+              },
+              "lineStyle": 0,
+              "points": "1500:694;1568:694"
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "LM_UML_00302",
+              "_parent": {
+                "$ref": "LM_UML_00003"
+              },
+              "model": {
+                "$ref": "LM_UML_00301"
+              },
+              "font": "Arial;11;0",
+              "head": {
+                "$ref": "LM_UML_00272"
+              },
+              "tail": {
+                "$ref": "LM_UML_00246"
+              },
+              "lineStyle": 0,
+              "points": "1500:816;1568:816"
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "LM_UML_00004",
+          "_parent": {
+            "$ref": "LM_UML_00002"
+          },
+          "name": "ru.mirea.delivery (domain, app, port, lastmile)",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00008",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "Courier",
+              "isAbstract": true,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00010",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "status",
+                  "visibility": "private",
+                  "type": "CourierStatus"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00011",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "profile",
+                  "visibility": "private",
+                  "type": "VehicleProfile"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00012",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "vehicleType",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00013",
+                      "_parent": {
+                        "$ref": "LM_UML_00012"
+                      },
+                      "name": "",
+                      "type": "VehicleType",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00014",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "travelSeconds",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00015",
+                      "_parent": {
+                        "$ref": "LM_UML_00014"
+                      },
+                      "name": "",
+                      "type": "double",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00016",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "startShift",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00017",
+                      "_parent": {
+                        "$ref": "LM_UML_00016"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00018",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "endShift",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00019",
+                      "_parent": {
+                        "$ref": "LM_UML_00018"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLAssociation",
+                  "_id": "LM_UML_00158",
+                  "_parent": {
+                    "$ref": "LM_UML_00008"
+                  },
+                  "name": "",
+                  "end1": {
+                    "_type": "UMLAssociationEnd",
+                    "_id": "LM_UML_00159",
+                    "_parent": {
+                      "$ref": "LM_UML_00158"
+                    },
+                    "reference": {
+                      "$ref": "LM_UML_00008"
+                    },
+                    "aggregation": "none"
+                  },
+                  "end2": {
+                    "_type": "UMLAssociationEnd",
+                    "_id": "LM_UML_00160",
+                    "_parent": {
+                      "$ref": "LM_UML_00158"
+                    },
+                    "reference": {
+                      "$ref": "LM_UML_00035"
+                    },
+                    "navigable": "navigable",
+                    "name": "currentDeliveryId",
+                    "multiplicity": "0..1"
+                  }
+                }
+              ],
+              "stereotype": "abstract"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00020",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "FootCourier",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00022",
+                  "_parent": {
+                    "$ref": "LM_UML_00020"
+                  },
+                  "name": "PROFILE",
+                  "visibility": "package",
+                  "type": "VehicleProfile",
+                  "isStatic": true
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00023",
+                  "_parent": {
+                    "$ref": "LM_UML_00020"
+                  },
+                  "name": "vehicleType",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00024",
+                      "_parent": {
+                        "$ref": "LM_UML_00023"
+                      },
+                      "name": "",
+                      "type": "VehicleType",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00152",
+                  "_parent": {
+                    "$ref": "LM_UML_00020"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00020"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00008"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00025",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "BikeCourier",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00027",
+                  "_parent": {
+                    "$ref": "LM_UML_00025"
+                  },
+                  "name": "PROFILE",
+                  "visibility": "package",
+                  "type": "VehicleProfile",
+                  "isStatic": true
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00028",
+                  "_parent": {
+                    "$ref": "LM_UML_00025"
+                  },
+                  "name": "vehicleType",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00029",
+                      "_parent": {
+                        "$ref": "LM_UML_00028"
+                      },
+                      "name": "",
+                      "type": "VehicleType",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00154",
+                  "_parent": {
+                    "$ref": "LM_UML_00025"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00025"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00008"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00030",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "CarCourier",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00032",
+                  "_parent": {
+                    "$ref": "LM_UML_00030"
+                  },
+                  "name": "PROFILE",
+                  "visibility": "package",
+                  "type": "VehicleProfile",
+                  "isStatic": true
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00033",
+                  "_parent": {
+                    "$ref": "LM_UML_00030"
+                  },
+                  "name": "vehicleType",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00034",
+                      "_parent": {
+                        "$ref": "LM_UML_00033"
+                      },
+                      "name": "",
+                      "type": "VehicleType",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00156",
+                  "_parent": {
+                    "$ref": "LM_UML_00030"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00030"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00008"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00035",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "Delivery",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00037",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "orderId",
+                  "visibility": "private",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00038",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "status",
+                  "visibility": "private",
+                  "type": "DeliveryStatus"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00039",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "courierId",
+                  "visibility": "private",
+                  "type": "String"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00040",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "accept",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00041",
+                      "_parent": {
+                        "$ref": "LM_UML_00040"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00042",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "pickUp",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00043",
+                      "_parent": {
+                        "$ref": "LM_UML_00042"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00044",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "complete",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00045",
+                      "_parent": {
+                        "$ref": "LM_UML_00044"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00046",
+                  "_parent": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "name": "cancel",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00047",
+                      "_parent": {
+                        "$ref": "LM_UML_00046"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00048",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "Offer",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00050",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "deliveryId",
+                  "visibility": "private",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00051",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "sequence",
+                  "visibility": "private",
+                  "type": "int"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00052",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "expiresAt",
+                  "visibility": "private",
+                  "type": "Instant"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00053",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "isOpen",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00054",
+                      "_parent": {
+                        "$ref": "LM_UML_00053"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00055",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "respond",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00056",
+                      "_parent": {
+                        "$ref": "LM_UML_00055"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00057",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "expire",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00058",
+                      "_parent": {
+                        "$ref": "LM_UML_00057"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLAssociation",
+                  "_id": "LM_UML_00162",
+                  "_parent": {
+                    "$ref": "LM_UML_00048"
+                  },
+                  "name": "",
+                  "end1": {
+                    "_type": "UMLAssociationEnd",
+                    "_id": "LM_UML_00163",
+                    "_parent": {
+                      "$ref": "LM_UML_00162"
+                    },
+                    "reference": {
+                      "$ref": "LM_UML_00048"
+                    },
+                    "aggregation": "none"
+                  },
+                  "end2": {
+                    "_type": "UMLAssociationEnd",
+                    "_id": "LM_UML_00164",
+                    "_parent": {
+                      "$ref": "LM_UML_00162"
+                    },
+                    "reference": {
+                      "$ref": "LM_UML_00035"
+                    },
+                    "navigable": "navigable",
+                    "name": "deliveryId",
+                    "multiplicity": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00059",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "DispatchService",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00061",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "name": "deliveries",
+                  "visibility": "private",
+                  "type": "DeliveryRepository"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00062",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "name": "routing",
+                  "visibility": "private",
+                  "type": "Routing"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00063",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "name": "requestCourier",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00064",
+                      "_parent": {
+                        "$ref": "LM_UML_00063"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00065",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "name": "offerNext",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00066",
+                      "_parent": {
+                        "$ref": "LM_UML_00065"
+                      },
+                      "name": "",
+                      "type": "OfferOutcome",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00067",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "name": "expireOffers",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00068",
+                      "_parent": {
+                        "$ref": "LM_UML_00067"
+                      },
+                      "name": "",
+                      "type": "int",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00166",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00035"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00168",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00170",
+                  "_parent": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00059"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00077"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00069",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "Routing",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00071",
+                  "_parent": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "name": "planner",
+                  "visibility": "private",
+                  "type": "RoutePlanner"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00072",
+                  "_parent": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "name": "deliveries",
+                  "visibility": "private",
+                  "type": "DeliveryRepository"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00073",
+                  "_parent": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "name": "rankCandidates",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00074",
+                      "_parent": {
+                        "$ref": "LM_UML_00073"
+                      },
+                      "name": "",
+                      "type": "List",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00075",
+                  "_parent": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "name": "deliveryRoute",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00076",
+                      "_parent": {
+                        "$ref": "LM_UML_00075"
+                      },
+                      "name": "",
+                      "type": "RoadRoute",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00172",
+                  "_parent": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00085"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00174",
+                  "_parent": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00069"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00077"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00077",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "DeliveryRepository",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00079",
+                  "_parent": {
+                    "$ref": "LM_UML_00077"
+                  },
+                  "name": "deliveryOfOrder",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00080",
+                      "_parent": {
+                        "$ref": "LM_UML_00079"
+                      },
+                      "name": "",
+                      "type": "Delivery",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00081",
+                  "_parent": {
+                    "$ref": "LM_UML_00077"
+                  },
+                  "name": "candidates",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00082",
+                      "_parent": {
+                        "$ref": "LM_UML_00081"
+                      },
+                      "name": "",
+                      "type": "Candidates",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00083",
+                  "_parent": {
+                    "$ref": "LM_UML_00077"
+                  },
+                  "name": "routeOf",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00084",
+                      "_parent": {
+                        "$ref": "LM_UML_00083"
+                      },
+                      "name": "",
+                      "type": "RoadRoute",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00085",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "RoutePlanner",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00087",
+                  "_parent": {
+                    "$ref": "LM_UML_00085"
+                  },
+                  "name": "roadDistances",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00088",
+                      "_parent": {
+                        "$ref": "LM_UML_00087"
+                      },
+                      "name": "",
+                      "type": "List",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00089",
+                  "_parent": {
+                    "$ref": "LM_UML_00085"
+                  },
+                  "name": "route",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00090",
+                      "_parent": {
+                        "$ref": "LM_UML_00089"
+                      },
+                      "name": "",
+                      "type": "RoadRoute",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00091",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "CourierService",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00093",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "name": "deliveries",
+                  "visibility": "private",
+                  "type": "DeliveryRepository"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00094",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "name": "positions",
+                  "visibility": "private",
+                  "type": "PositionCache"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00095",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "name": "dashboard",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00096",
+                      "_parent": {
+                        "$ref": "LM_UML_00095"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00097",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "name": "setShift",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00098",
+                      "_parent": {
+                        "$ref": "LM_UML_00097"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00099",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "name": "accept",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00100",
+                      "_parent": {
+                        "$ref": "LM_UML_00099"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00176",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00077"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00178",
+                  "_parent": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00091"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00101"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00101",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "PositionCache",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00103",
+                  "_parent": {
+                    "$ref": "LM_UML_00101"
+                  },
+                  "name": "save",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00104",
+                      "_parent": {
+                        "$ref": "LM_UML_00103"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00105",
+                  "_parent": {
+                    "$ref": "LM_UML_00101"
+                  },
+                  "name": "get",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00106",
+                      "_parent": {
+                        "$ref": "LM_UML_00105"
+                      },
+                      "name": "",
+                      "type": "Position",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00107",
+                  "_parent": {
+                    "$ref": "LM_UML_00101"
+                  },
+                  "name": "publish",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00108",
+                      "_parent": {
+                        "$ref": "LM_UML_00107"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00109",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "OutboxRelay",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00111",
+                  "_parent": {
+                    "$ref": "LM_UML_00109"
+                  },
+                  "name": "broker",
+                  "visibility": "private",
+                  "type": "MessageBroker"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00112",
+                  "_parent": {
+                    "$ref": "LM_UML_00109"
+                  },
+                  "name": "tick",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00113",
+                      "_parent": {
+                        "$ref": "LM_UML_00112"
+                      },
+                      "name": "",
+                      "type": "int",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00180",
+                  "_parent": {
+                    "$ref": "LM_UML_00109"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00109"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00114"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00114",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "MessageBroker",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00116",
+                  "_parent": {
+                    "$ref": "LM_UML_00114"
+                  },
+                  "name": "send",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00117",
+                      "_parent": {
+                        "$ref": "LM_UML_00116"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00118",
+                  "_parent": {
+                    "$ref": "LM_UML_00114"
+                  },
+                  "name": "ensureTopic",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00119",
+                      "_parent": {
+                        "$ref": "LM_UML_00118"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00120",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "RoutingStrategy",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00122",
+                  "_parent": {
+                    "$ref": "LM_UML_00120"
+                  },
+                  "name": "build",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00123",
+                      "_parent": {
+                        "$ref": "LM_UML_00122"
+                      },
+                      "name": "",
+                      "type": "Route",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00124",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "GreedyStrategy",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00126",
+                  "_parent": {
+                    "$ref": "LM_UML_00124"
+                  },
+                  "name": "ctx",
+                  "visibility": "private",
+                  "type": "PlanningContext"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00127",
+                  "_parent": {
+                    "$ref": "LM_UML_00124"
+                  },
+                  "name": "build",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00128",
+                      "_parent": {
+                        "$ref": "LM_UML_00127"
+                      },
+                      "name": "",
+                      "type": "Route",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLInterfaceRealization",
+                  "_id": "LM_UML_00182",
+                  "_parent": {
+                    "$ref": "LM_UML_00124"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00124"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00120"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00129",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "TwoOptStrategy",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00131",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "name": "initial",
+                  "visibility": "private",
+                  "type": "RoutingStrategy"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00132",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "name": "evaluator",
+                  "visibility": "private",
+                  "type": "RouteEvaluator"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00133",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "name": "maxPasses",
+                  "visibility": "private",
+                  "type": "int"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00134",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "name": "build",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00135",
+                      "_parent": {
+                        "$ref": "LM_UML_00134"
+                      },
+                      "name": "",
+                      "type": "Route",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00136",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "name": "improve",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00137",
+                      "_parent": {
+                        "$ref": "LM_UML_00136"
+                      },
+                      "name": "",
+                      "type": "Improvement",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLInterfaceRealization",
+                  "_id": "LM_UML_00184",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00120"
+                  }
+                },
+                {
+                  "_type": "UMLAssociation",
+                  "_id": "LM_UML_00186",
+                  "_parent": {
+                    "$ref": "LM_UML_00129"
+                  },
+                  "name": "",
+                  "end1": {
+                    "_type": "UMLAssociationEnd",
+                    "_id": "LM_UML_00187",
+                    "_parent": {
+                      "$ref": "LM_UML_00186"
+                    },
+                    "reference": {
+                      "$ref": "LM_UML_00129"
+                    },
+                    "aggregation": "shared"
+                  },
+                  "end2": {
+                    "_type": "UMLAssociationEnd",
+                    "_id": "LM_UML_00188",
+                    "_parent": {
+                      "$ref": "LM_UML_00186"
+                    },
+                    "reference": {
+                      "$ref": "LM_UML_00120"
+                    },
+                    "navigable": "navigable",
+                    "name": "initial",
+                    "multiplicity": "1"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00138",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "AssignmentPolicy",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00140",
+                  "_parent": {
+                    "$ref": "LM_UML_00138"
+                  },
+                  "name": "assign",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00141",
+                      "_parent": {
+                        "$ref": "LM_UML_00140"
+                      },
+                      "name": "",
+                      "type": "Assignment",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00142",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "EarliestDeadlineFirstPolicy",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00144",
+                  "_parent": {
+                    "$ref": "LM_UML_00142"
+                  },
+                  "name": "routing",
+                  "visibility": "private",
+                  "type": "RoutingStrategy"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00145",
+                  "_parent": {
+                    "$ref": "LM_UML_00142"
+                  },
+                  "name": "evaluator",
+                  "visibility": "private",
+                  "type": "RouteEvaluator"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00146",
+                  "_parent": {
+                    "$ref": "LM_UML_00142"
+                  },
+                  "name": "assign",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00147",
+                      "_parent": {
+                        "$ref": "LM_UML_00146"
+                      },
+                      "name": "",
+                      "type": "Assignment",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLInterfaceRealization",
+                  "_id": "LM_UML_00190",
+                  "_parent": {
+                    "$ref": "LM_UML_00142"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00142"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00138"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00148",
+              "_parent": {
+                "$ref": "LM_UML_00004"
+              },
+              "name": "Planner",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00150",
+                  "_parent": {
+                    "$ref": "LM_UML_00148"
+                  },
+                  "name": "plan",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00151",
+                      "_parent": {
+                        "$ref": "LM_UML_00150"
+                      },
+                      "name": "",
+                      "type": "Plan",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00192",
+                  "_parent": {
+                    "$ref": "LM_UML_00148"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00148"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00138"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00194",
+                  "_parent": {
+                    "$ref": "LM_UML_00148"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00148"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00120"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "LM_UML_00005",
+          "_parent": {
+            "$ref": "LM_UML_00002"
+          },
+          "name": "ru.mirea.payment (domain, app, port)",
+          "ownedElements": [
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00196",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "PaymentOperation",
+              "isAbstract": true,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00198",
+                  "_parent": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "name": "type",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00199",
+                      "_parent": {
+                        "$ref": "LM_UML_00198"
+                      },
+                      "name": "",
+                      "type": "OperationType",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00200",
+                  "_parent": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "name": "executeAtProvider",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00201",
+                      "_parent": {
+                        "$ref": "LM_UML_00200"
+                      },
+                      "name": "",
+                      "type": "ProviderOutcome",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00202",
+                  "_parent": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "name": "applyOutcome",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00203",
+                      "_parent": {
+                        "$ref": "LM_UML_00202"
+                      },
+                      "name": "",
+                      "type": "Completion",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00204",
+                  "_parent": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "name": "happenedAtProvider",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00205",
+                      "_parent": {
+                        "$ref": "LM_UML_00204"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00291",
+                  "_parent": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "stereotype": "use"
+                }
+              ],
+              "stereotype": "sealed"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00206",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "AuthorizeOperation",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00283",
+                  "_parent": {
+                    "$ref": "LM_UML_00206"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00206"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00196"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00208",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "CaptureOperation",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00285",
+                  "_parent": {
+                    "$ref": "LM_UML_00208"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00208"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00196"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00210",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "VoidOperation",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00287",
+                  "_parent": {
+                    "$ref": "LM_UML_00210"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00210"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00196"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00212",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "RefundOperation",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [],
+              "ownedElements": [
+                {
+                  "_type": "UMLGeneralization",
+                  "_id": "LM_UML_00289",
+                  "_parent": {
+                    "$ref": "LM_UML_00212"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00212"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00196"
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00214",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "Payment",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00216",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "id",
+                  "visibility": "private",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00217",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "orderId",
+                  "visibility": "private",
+                  "type": "String"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00218",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "amount",
+                  "visibility": "private",
+                  "type": "long"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00219",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "refundedAmount",
+                  "visibility": "private",
+                  "type": "long"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00220",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "status",
+                  "visibility": "private",
+                  "type": "PaymentStatus"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00221",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "version",
+                  "visibility": "private",
+                  "type": "int"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00222",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "planCapture",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00223",
+                      "_parent": {
+                        "$ref": "LM_UML_00222"
+                      },
+                      "name": "",
+                      "type": "OperationPlan",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00224",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "planVoid",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00225",
+                      "_parent": {
+                        "$ref": "LM_UML_00224"
+                      },
+                      "name": "",
+                      "type": "OperationPlan",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00226",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "planRefund",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00227",
+                      "_parent": {
+                        "$ref": "LM_UML_00226"
+                      },
+                      "name": "",
+                      "type": "OperationPlan",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00228",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "markAuthorized",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00229",
+                      "_parent": {
+                        "$ref": "LM_UML_00228"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00230",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "markCaptured",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00231",
+                      "_parent": {
+                        "$ref": "LM_UML_00230"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00232",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "markVoided",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00233",
+                      "_parent": {
+                        "$ref": "LM_UML_00232"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00234",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "name": "markRefunded",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00235",
+                      "_parent": {
+                        "$ref": "LM_UML_00234"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00293",
+                  "_parent": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00236"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00236",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "Money",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00238",
+                  "_parent": {
+                    "$ref": "LM_UML_00236"
+                  },
+                  "name": "kopecks",
+                  "visibility": "private",
+                  "type": "long"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00239",
+                  "_parent": {
+                    "$ref": "LM_UML_00236"
+                  },
+                  "name": "kopecks",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00240",
+                      "_parent": {
+                        "$ref": "LM_UML_00239"
+                      },
+                      "name": "",
+                      "type": "long",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00241",
+                  "_parent": {
+                    "$ref": "LM_UML_00236"
+                  },
+                  "name": "of",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00242",
+                      "_parent": {
+                        "$ref": "LM_UML_00241"
+                      },
+                      "name": "",
+                      "type": "Money",
+                      "direction": "return"
+                    }
+                  ],
+                  "isStatic": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00243",
+                  "_parent": {
+                    "$ref": "LM_UML_00236"
+                  },
+                  "name": "toProviderValue",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00244",
+                      "_parent": {
+                        "$ref": "LM_UML_00243"
+                      },
+                      "name": "",
+                      "type": "String",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [],
+              "stereotype": "record"
+            },
+            {
+              "_type": "UMLClass",
+              "_id": "LM_UML_00245",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "PaymentOperationsService",
+              "isAbstract": false,
+              "attributes": [
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00247",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "repository",
+                  "visibility": "private",
+                  "type": "PaymentRepository"
+                },
+                {
+                  "_type": "UMLAttribute",
+                  "_id": "LM_UML_00248",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "provider",
+                  "visibility": "private",
+                  "type": "PaymentProvider"
+                }
+              ],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00249",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "authorize",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00250",
+                      "_parent": {
+                        "$ref": "LM_UML_00249"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00251",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "capture",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00252",
+                      "_parent": {
+                        "$ref": "LM_UML_00251"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00253",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "voidPayment",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00254",
+                      "_parent": {
+                        "$ref": "LM_UML_00253"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00255",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "refund",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00256",
+                      "_parent": {
+                        "$ref": "LM_UML_00255"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00257",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "reconcile",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00258",
+                      "_parent": {
+                        "$ref": "LM_UML_00257"
+                      },
+                      "name": "",
+                      "type": "boolean",
+                      "direction": "return"
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00259",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "name": "historyOfOrder",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00260",
+                      "_parent": {
+                        "$ref": "LM_UML_00259"
+                      },
+                      "name": "",
+                      "type": "Map",
+                      "direction": "return"
+                    }
+                  ]
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00295",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00214"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00297",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00196"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00299",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00261"
+                  },
+                  "stereotype": "use"
+                },
+                {
+                  "_type": "UMLDependency",
+                  "_id": "LM_UML_00301",
+                  "_parent": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "source": {
+                    "$ref": "LM_UML_00245"
+                  },
+                  "target": {
+                    "$ref": "LM_UML_00271"
+                  },
+                  "stereotype": "use"
+                }
+              ]
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00261",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "PaymentRepository",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00263",
+                  "_parent": {
+                    "$ref": "LM_UML_00261"
+                  },
+                  "name": "startAuthorization",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00264",
+                      "_parent": {
+                        "$ref": "LM_UML_00263"
+                      },
+                      "name": "",
+                      "type": "StartedOperation",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00265",
+                  "_parent": {
+                    "$ref": "LM_UML_00261"
+                  },
+                  "name": "startOperation",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00266",
+                      "_parent": {
+                        "$ref": "LM_UML_00265"
+                      },
+                      "name": "",
+                      "type": "StartedOperation",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00267",
+                  "_parent": {
+                    "$ref": "LM_UML_00261"
+                  },
+                  "name": "finish",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00268",
+                      "_parent": {
+                        "$ref": "LM_UML_00267"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00269",
+                  "_parent": {
+                    "$ref": "LM_UML_00261"
+                  },
+                  "name": "history",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00270",
+                      "_parent": {
+                        "$ref": "LM_UML_00269"
+                      },
+                      "name": "",
+                      "type": "List",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            },
+            {
+              "_type": "UMLInterface",
+              "_id": "LM_UML_00271",
+              "_parent": {
+                "$ref": "LM_UML_00005"
+              },
+              "name": "PaymentProvider",
+              "isAbstract": false,
+              "attributes": [],
+              "operations": [
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00273",
+                  "_parent": {
+                    "$ref": "LM_UML_00271"
+                  },
+                  "name": "hold",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00274",
+                      "_parent": {
+                        "$ref": "LM_UML_00273"
+                      },
+                      "name": "",
+                      "type": "HoldResult",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00275",
+                  "_parent": {
+                    "$ref": "LM_UML_00271"
+                  },
+                  "name": "capture",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00276",
+                      "_parent": {
+                        "$ref": "LM_UML_00275"
+                      },
+                      "name": "",
+                      "type": "String",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00277",
+                  "_parent": {
+                    "$ref": "LM_UML_00271"
+                  },
+                  "name": "cancel",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00278",
+                      "_parent": {
+                        "$ref": "LM_UML_00277"
+                      },
+                      "name": "",
+                      "type": "void",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00279",
+                  "_parent": {
+                    "$ref": "LM_UML_00271"
+                  },
+                  "name": "refund",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00280",
+                      "_parent": {
+                        "$ref": "LM_UML_00279"
+                      },
+                      "name": "",
+                      "type": "String",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                },
+                {
+                  "_type": "UMLOperation",
+                  "_id": "LM_UML_00281",
+                  "_parent": {
+                    "$ref": "LM_UML_00271"
+                  },
+                  "name": "status",
+                  "visibility": "public",
+                  "parameters": [
+                    {
+                      "_type": "UMLParameter",
+                      "_id": "LM_UML_00282",
+                      "_parent": {
+                        "$ref": "LM_UML_00281"
+                      },
+                      "name": "",
+                      "type": "ProviderPaymentStatus",
+                      "direction": "return"
+                    }
+                  ],
+                  "isAbstract": true
+                }
+              ],
+              "ownedElements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
