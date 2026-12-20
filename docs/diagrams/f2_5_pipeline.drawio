@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-20T22:50:00.000Z" agent="Mozilla/5.0" version="24.7.17" type="device">
+  <diagram id="d1" name="Четырёхэтапный конвейер планирования PDPTW">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="345" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c2" value="&lt;b&gt;Этап 1&lt;/b&gt;&lt;br/&gt;Граф и матрица&lt;br/&gt;Дейкстры" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=10;fillColor=#e3effc;strokeColor=#1d4ed8;strokeWidth=1.8;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="20" y="32" width="226" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;i&gt;O(P·(V+E) log V)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1d4ed8;strokeWidth=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="32" y="114" width="202" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="14,5 мс (Py) / 5,0 мс (JVM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1d4ed8;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=11;fontColor=#374151;" vertex="1" parent="1">
+          <mxGeometry x="26" y="178" width="214" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="&lt;b&gt;Этап 2&lt;/b&gt;&lt;br/&gt;Назначение заказов&lt;br/&gt;по сроку (EDF)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=10;fillColor=#fff3e0;strokeColor=#c2410c;strokeWidth=1.8;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="290" y="32" width="226" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="&lt;i&gt;O(m log m + m·k·n²)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c2410c;strokeWidth=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="302" y="114" width="202" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="3,3 мс (Py) / 0,7 мс (JVM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c2410c;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=11;fontColor=#374151;" vertex="1" parent="1">
+          <mxGeometry x="296" y="178" width="214" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="&lt;b&gt;Этап 3&lt;/b&gt;&lt;br/&gt;Маршрут курьера:&lt;br/&gt;ближайший сосед" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=10;fillColor=#e6f4ea;strokeColor=#15803d;strokeWidth=1.8;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="560" y="32" width="226" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="&lt;i&gt;O(n²)&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#15803d;strokeWidth=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="572" y="114" width="202" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="подпрограмма этапов 2 и 4" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#15803d;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=11;fontColor=#374151;" vertex="1" parent="1">
+          <mxGeometry x="566" y="178" width="214" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="&lt;b&gt;Этап 4&lt;/b&gt;&lt;br/&gt;Локальный поиск 2-opt&lt;br/&gt;и проверка ограничений" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=10;fillColor=#e6f4ea;strokeColor=#15803d;strokeWidth=1.8;fontFamily=Arial;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="830" y="32" width="226" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="&lt;i&gt;O(n³) за проход&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#15803d;strokeWidth=1;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="842" y="114" width="202" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="3,8 мс (Py) / 0,9 мс (JVM)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#15803d;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=11;fontColor=#374151;" vertex="1" parent="1">
+          <mxGeometry x="836" y="178" width="214" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="" style="endArrow=classic;html=1;strokeColor=#222222;strokeWidth=2;exitX=1;exitY=0.45;entryX=0;entryY=0.45;" edge="1" parent="1" source="c2" target="c5">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c15" value="" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#c2410c;strokeWidth=1.8;dashed=1;dashPattern=5 3;exitX=1;exitY=0.45;entryX=0;entryY=0.45;" edge="1" parent="1" source="c5" target="c8">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c16" value="вызов" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=#ffffff;fontFamily=Arial;fontSize=10;fontColor=#c2410c;" vertex="1" parent="1">
+          <mxGeometry x="520" y="58" width="36" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="" style="endArrow=classic;html=1;strokeColor=#222222;strokeWidth=2;exitX=1;exitY=0.45;entryX=0;entryY=0.45;" edge="1" parent="1" source="c8" target="c11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="c18" value="&lt;i&gt;Медиана 30 прогонов на data/moscow_sample.json (145 узлов, 6 курьеров, 20 заказов): Python 3.12 — 21,5 мс (сумма медиан фаз 21,6 мс) · Java 21 (JIT) — 6,6 мс (×3,3 быстрее).&lt;/i&gt;" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#374151;" vertex="1" parent="1">
+          <mxGeometry x="20" y="232" width="1040" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_Process_LastMile" targetNamespace="http://bpmn.io/schema/bpmn" exporter="bpmn-js" exporterVersion="17.11.1">
+  <bpmn:collaboration id="Collab_LastMile">
+    <bpmn:participant id="Pool_Client" name="Клиент" />
+    <bpmn:participant id="Pool_Main" name="Выполнить курьерскую доставку заказа" processRef="Process_LastMile" />
+    <bpmn:messageFlow id="MF_Order" name="Заказ с окном доставки" sourceRef="Pool_Client" targetRef="Start_Order" />
+    <bpmn:messageFlow id="MF_Cancel" name="Уведомление об отмене" sourceRef="End_Rejected" targetRef="Pool_Client" />
+    <bpmn:messageFlow id="MF_CancelOp" name="Уведомление об отмене" sourceRef="Task_SendCancel" targetRef="Pool_Client" />
+    <bpmn:messageFlow id="MF_Status" name="Статус и время прибытия" sourceRef="Task_Notify" targetRef="Pool_Client" />
+    <bpmn:messageFlow id="MF_Delivered" name="Подтверждение вручения" sourceRef="End_Delivered" targetRef="Pool_Client" />
+  </bpmn:collaboration>
+  <bpmn:process id="Process_LastMile" name="Выполнить курьерскую доставку заказа" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_Process_LastMile">
+      <bpmn:lane id="Lane_Rest" name="Ресторан">
+        <bpmn:flowNodeRef>Start_Order</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Confirm</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Ev_TimerRest</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_Confirmed</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Cook</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Ready</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_System" name="Информационная система">
+        <bpmn:flowNodeRef>Gw_MergeReject</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Void</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Rejected</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Capture</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_AndSplit</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_MergeRound</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Ev_TimerRound</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Assign</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_Assigned</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_RouteOffer</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Refund</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_SendCancel</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Term</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Notify</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Close</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>End_Delivered</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Operator" name="Оператор">
+        <bpmn:flowNodeRef>Task_Operator</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_OpDecision</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="Lane_Courier" name="Курьер">
+        <bpmn:flowNodeRef>Task_ReviewOffer</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Ev_Timer90</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_Accept</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_MergeRetry</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_MergeCourier</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Gw_AndJoin</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Pickup</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>Task_Deliver</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="Start_Order" name="Поступил заказ с резервом оплаты">
+      <bpmn:outgoing>F_1</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="Start_Order_ed" />
+    </bpmn:startEvent>
+    <bpmn:userTask id="Task_Confirm" name="Подтвердить заказ и задать готовность">
+      <bpmn:incoming>F_1</bpmn:incoming>
+      <bpmn:outgoing>F_2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:boundaryEvent id="Ev_TimerRest" name="3 мин" attachedToRef="Task_Confirm" cancelActivity="true">
+      <bpmn:outgoing>F_3t</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="Ev_TimerRest_ed" />
+    </bpmn:boundaryEvent>
+    <bpmn:exclusiveGateway id="Gw_Confirmed" name="Заказ принят?">
+      <bpmn:incoming>F_2</bpmn:incoming>
+      <bpmn:outgoing>F_3</bpmn:outgoing>
+      <bpmn:outgoing>F_5</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:manualTask id="Task_Cook" name="Приготовить и упаковать заказ">
+      <bpmn:incoming>F_7</bpmn:incoming>
+      <bpmn:outgoing>F_8</bpmn:outgoing>
+    </bpmn:manualTask>
+    <bpmn:userTask id="Task_Ready" name="Отметить готовность заказа">
+      <bpmn:incoming>F_8</bpmn:incoming>
+      <bpmn:outgoing>F_22</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="Gw_MergeReject">
+      <bpmn:incoming>F_3</bpmn:incoming>
+      <bpmn:incoming>F_3t</bpmn:incoming>
+      <bpmn:outgoing>F_4a</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Task_Void" name="Снять резерв оплаты">
+      <bpmn:incoming>F_4a</bpmn:incoming>
+      <bpmn:outgoing>F_4b</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="End_Rejected" name="Заказ отменён рестораном">
+      <bpmn:incoming>F_4b</bpmn:incoming>
+      <bpmn:messageEventDefinition id="End_Rejected_ed" />
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="Task_Refund" name="Вернуть оплату заказа">
+      <bpmn:incoming>F_15a</bpmn:incoming>
+      <bpmn:outgoing>F_15b</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sendTask id="Task_SendCancel" name="Уведомить клиента об отмене">
+      <bpmn:incoming>F_15b</bpmn:incoming>
+      <bpmn:outgoing>F_15c</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:endEvent id="End_Term" name="Заказ отменён, оплата возвращена">
+      <bpmn:incoming>F_15c</bpmn:incoming>
+      <bpmn:terminateEventDefinition id="End_Term_ed" />
+    </bpmn:endEvent>
+    <bpmn:serviceTask id="Task_Capture" name="Списать оплату заказа">
+      <bpmn:incoming>F_5</bpmn:incoming>
+      <bpmn:outgoing>F_6</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:parallelGateway id="Gw_AndSplit">
+      <bpmn:incoming>F_6</bpmn:incoming>
+      <bpmn:outgoing>F_7</bpmn:outgoing>
+      <bpmn:outgoing>F_9</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:exclusiveGateway id="Gw_MergeRound">
+      <bpmn:incoming>F_9</bpmn:incoming>
+      <bpmn:incoming>F_19b</bpmn:incoming>
+      <bpmn:outgoing>F_10</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:intermediateCatchEvent id="Ev_TimerRound" name="Раунд (1 мин)">
+      <bpmn:incoming>F_10</bpmn:incoming>
+      <bpmn:outgoing>F_11</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="Ev_TimerRound_ed" />
+    </bpmn:intermediateCatchEvent>
+    <bpmn:serviceTask id="Task_Assign" name="Подобрать курьеров и построить маршруты">
+      <bpmn:incoming>F_11</bpmn:incoming>
+      <bpmn:outgoing>F_12</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:exclusiveGateway id="Gw_Assigned" name="Курьер найден?">
+      <bpmn:incoming>F_12</bpmn:incoming>
+      <bpmn:outgoing>F_13</bpmn:outgoing>
+      <bpmn:outgoing>F_17</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Task_RouteOffer" name="Предложить маршрут курьеру">
+      <bpmn:incoming>F_17</bpmn:incoming>
+      <bpmn:outgoing>F_18</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sendTask id="Task_Notify" name="Отправить клиенту прогноз прибытия">
+      <bpmn:incoming>F_24</bpmn:incoming>
+      <bpmn:outgoing>F_25</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:serviceTask id="Task_Close" name="Закрыть доставку и освободить курьера">
+      <bpmn:incoming>F_26</bpmn:incoming>
+      <bpmn:outgoing>F_27</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="End_Delivered" name="Заказ доставлен клиенту">
+      <bpmn:incoming>F_27</bpmn:incoming>
+      <bpmn:messageEventDefinition id="End_Delivered_ed" />
+    </bpmn:endEvent>
+    <bpmn:userTask id="Task_Operator" name="Разобрать заказ без курьера">
+      <bpmn:incoming>F_13</bpmn:incoming>
+      <bpmn:outgoing>F_14</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="Gw_OpDecision" name="Назначен вручную?">
+      <bpmn:incoming>F_14</bpmn:incoming>
+      <bpmn:outgoing>F_15a</bpmn:outgoing>
+      <bpmn:outgoing>F_16</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="Task_ReviewOffer" name="Рассмотреть предложение маршрута">
+      <bpmn:incoming>F_18</bpmn:incoming>
+      <bpmn:outgoing>F_18b</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:boundaryEvent id="Ev_Timer90" name="90 с" attachedToRef="Task_ReviewOffer" cancelActivity="true">
+      <bpmn:outgoing>F_19t</bpmn:outgoing>
+      <bpmn:timerEventDefinition id="Ev_Timer90_ed" />
+    </bpmn:boundaryEvent>
+    <bpmn:exclusiveGateway id="Gw_Accept" name="Принял?">
+      <bpmn:incoming>F_18b</bpmn:incoming>
+      <bpmn:outgoing>F_19a</bpmn:outgoing>
+      <bpmn:outgoing>F_20</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gw_MergeRetry">
+      <bpmn:incoming>F_19a</bpmn:incoming>
+      <bpmn:incoming>F_19t</bpmn:incoming>
+      <bpmn:outgoing>F_19b</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:exclusiveGateway id="Gw_MergeCourier">
+      <bpmn:incoming>F_16</bpmn:incoming>
+      <bpmn:incoming>F_20</bpmn:incoming>
+      <bpmn:outgoing>F_21</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:parallelGateway id="Gw_AndJoin">
+      <bpmn:incoming>F_22</bpmn:incoming>
+      <bpmn:incoming>F_21</bpmn:incoming>
+      <bpmn:outgoing>F_23</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:userTask id="Task_Pickup" name="Забрать заказ и начать доставку">
+      <bpmn:incoming>F_23</bpmn:incoming>
+      <bpmn:outgoing>F_24</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:userTask id="Task_Deliver" name="Доставить и вручить заказ">
+      <bpmn:incoming>F_25</bpmn:incoming>
+      <bpmn:outgoing>F_26</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:sequenceFlow id="F_1" sourceRef="Start_Order" targetRef="Task_Confirm" />
+    <bpmn:sequenceFlow id="F_2" sourceRef="Task_Confirm" targetRef="Gw_Confirmed" />
+    <bpmn:sequenceFlow id="F_3" sourceRef="Gw_Confirmed" targetRef="Gw_MergeReject" name="Нет" />
+    <bpmn:sequenceFlow id="F_3t" sourceRef="Ev_TimerRest" targetRef="Gw_MergeReject" />
+    <bpmn:sequenceFlow id="F_4a" sourceRef="Gw_MergeReject" targetRef="Task_Void" />
+    <bpmn:sequenceFlow id="F_4b" sourceRef="Task_Void" targetRef="End_Rejected" />
+    <bpmn:sequenceFlow id="F_5" sourceRef="Gw_Confirmed" targetRef="Task_Capture" name="Да" />
+    <bpmn:sequenceFlow id="F_6" sourceRef="Task_Capture" targetRef="Gw_AndSplit" />
+    <bpmn:sequenceFlow id="F_7" sourceRef="Gw_AndSplit" targetRef="Task_Cook" />
+    <bpmn:sequenceFlow id="F_8" sourceRef="Task_Cook" targetRef="Task_Ready" />
+    <bpmn:sequenceFlow id="F_22" sourceRef="Task_Ready" targetRef="Gw_AndJoin" />
+    <bpmn:sequenceFlow id="F_9" sourceRef="Gw_AndSplit" targetRef="Gw_MergeRound" />
+    <bpmn:sequenceFlow id="F_10" sourceRef="Gw_MergeRound" targetRef="Ev_TimerRound" />
+    <bpmn:sequenceFlow id="F_11" sourceRef="Ev_TimerRound" targetRef="Task_Assign" />
+    <bpmn:sequenceFlow id="F_12" sourceRef="Task_Assign" targetRef="Gw_Assigned" />
+    <bpmn:sequenceFlow id="F_13" sourceRef="Gw_Assigned" targetRef="Task_Operator" name="Нет" />
+    <bpmn:sequenceFlow id="F_14" sourceRef="Task_Operator" targetRef="Gw_OpDecision" />
+    <bpmn:sequenceFlow id="F_15a" sourceRef="Gw_OpDecision" targetRef="Task_Refund" name="Нет" />
+    <bpmn:sequenceFlow id="F_15b" sourceRef="Task_Refund" targetRef="Task_SendCancel" />
+    <bpmn:sequenceFlow id="F_15c" sourceRef="Task_SendCancel" targetRef="End_Term" />
+    <bpmn:sequenceFlow id="F_16" sourceRef="Gw_OpDecision" targetRef="Gw_MergeCourier" name="Да" />
+    <bpmn:sequenceFlow id="F_17" sourceRef="Gw_Assigned" targetRef="Task_RouteOffer" name="Да" />
+    <bpmn:sequenceFlow id="F_18" sourceRef="Task_RouteOffer" targetRef="Task_ReviewOffer" />
+    <bpmn:sequenceFlow id="F_18b" sourceRef="Task_ReviewOffer" targetRef="Gw_Accept" />
+    <bpmn:sequenceFlow id="F_19a" sourceRef="Gw_Accept" targetRef="Gw_MergeRetry" name="Нет" />
+    <bpmn:sequenceFlow id="F_19t" sourceRef="Ev_Timer90" targetRef="Gw_MergeRetry" />
+    <bpmn:sequenceFlow id="F_19b" sourceRef="Gw_MergeRetry" targetRef="Gw_MergeRound" />
+    <bpmn:sequenceFlow id="F_20" sourceRef="Gw_Accept" targetRef="Gw_MergeCourier" name="Да" />
+    <bpmn:sequenceFlow id="F_21" sourceRef="Gw_MergeCourier" targetRef="Gw_AndJoin" />
+    <bpmn:sequenceFlow id="F_23" sourceRef="Gw_AndJoin" targetRef="Task_Pickup" />
+    <bpmn:sequenceFlow id="F_24" sourceRef="Task_Pickup" targetRef="Task_Notify" />
+    <bpmn:sequenceFlow id="F_25" sourceRef="Task_Notify" targetRef="Task_Deliver" />
+    <bpmn:sequenceFlow id="F_26" sourceRef="Task_Deliver" targetRef="Task_Close" />
+    <bpmn:sequenceFlow id="F_27" sourceRef="Task_Close" targetRef="End_Delivered" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_Process_LastMile">
+    <bpmndi:BPMNPlane id="BPMNPlane_Process_LastMile" bpmnElement="Collab_LastMile">
+      <bpmndi:BPMNShape id="Pool_Client_di" bpmnElement="Pool_Client" isHorizontal="true">
+        <dc:Bounds x="96" y="24" width="2248" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Pool_Main_di" bpmnElement="Pool_Main" isHorizontal="true">
+        <dc:Bounds x="96" y="134" width="2248" height="670" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Rest_di" bpmnElement="Lane_Rest" isHorizontal="true">
+        <dc:Bounds x="126" y="134" width="2218" height="132" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_System_di" bpmnElement="Lane_System" isHorizontal="true">
+        <dc:Bounds x="126" y="266" width="2218" height="216" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Operator_di" bpmnElement="Lane_Operator" isHorizontal="true">
+        <dc:Bounds x="126" y="482" width="2218" height="120" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Lane_Courier_di" bpmnElement="Lane_Courier" isHorizontal="true">
+        <dc:Bounds x="126" y="602" width="2218" height="202" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Start_Order_di" bpmnElement="Start_Order">
+        <dc:Bounds x="176" y="175" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="140" y="214" width="108" height="28" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Confirm_di" bpmnElement="Task_Confirm">
+        <dc:Bounds x="248" y="153" width="132" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Ev_TimerRest_di" bpmnElement="Ev_TimerRest">
+        <dc:Bounds x="274" y="215" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="234" y="242" width="38" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Confirmed_di" bpmnElement="Gw_Confirmed" isMarkerVisible="true">
+        <dc:Bounds x="404" y="171" width="44" height="44" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="382" y="144" width="88" height="20" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Cook_di" bpmnElement="Task_Cook">
+        <dc:Bounds x="880" y="153" width="128" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Ready_di" bpmnElement="Task_Ready">
+        <dc:Bounds x="1614" y="153" width="128" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_MergeReject_di" bpmnElement="Gw_MergeReject" isMarkerVisible="true">
+        <dc:Bounds x="404" y="295" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Void_di" bpmnElement="Task_Void">
+        <dc:Bounds x="472" y="280" width="116" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Rejected_di" bpmnElement="End_Rejected">
+        <dc:Bounds x="634" y="299" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="600" y="340" width="104" height="26" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Refund_di" bpmnElement="Task_Refund">
+        <dc:Bounds x="1224" y="280" width="118" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_SendCancel_di" bpmnElement="Task_SendCancel">
+        <dc:Bounds x="1366" y="280" width="124" height="74" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Term_di" bpmnElement="End_Term">
+        <dc:Bounds x="1534" y="299" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1498" y="340" width="114" height="28" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Capture_di" bpmnElement="Task_Capture">
+        <dc:Bounds x="698" y="384" width="116" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_AndSplit_di" bpmnElement="Gw_AndSplit">
+        <dc:Bounds x="834" y="402" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_MergeRound_di" bpmnElement="Gw_MergeRound" isMarkerVisible="true">
+        <dc:Bounds x="896" y="402" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Ev_TimerRound_di" bpmnElement="Ev_TimerRound">
+        <dc:Bounds x="960" y="406" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="934" y="376" width="88" height="22" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Assign_di" bpmnElement="Task_Assign">
+        <dc:Bounds x="1014" y="384" width="144" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Assigned_di" bpmnElement="Gw_Assigned" isMarkerVisible="true">
+        <dc:Bounds x="1178" y="402" width="44" height="44" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1152" y="372" width="96" height="24" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_RouteOffer_di" bpmnElement="Task_RouteOffer">
+        <dc:Bounds x="1366" y="384" width="124" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Notify_di" bpmnElement="Task_Notify">
+        <dc:Bounds x="1840" y="384" width="132" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Close_di" bpmnElement="Task_Close">
+        <dc:Bounds x="2058" y="384" width="136" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="End_Delivered_di" bpmnElement="End_Delivered">
+        <dc:Bounds x="2244" y="406" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2212" y="448" width="100" height="26" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Operator_di" bpmnElement="Task_Operator">
+        <dc:Bounds x="1112" y="504" width="128" height="76" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_OpDecision_di" bpmnElement="Gw_OpDecision" isMarkerVisible="true">
+        <dc:Bounds x="1261" y="520" width="44" height="44" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1310" y="526" width="70" height="28" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_ReviewOffer_di" bpmnElement="Task_ReviewOffer">
+        <dc:Bounds x="1362" y="622" width="132" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Ev_Timer90_di" bpmnElement="Ev_Timer90">
+        <dc:Bounds x="1378" y="684" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1338" y="708" width="34" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_Accept_di" bpmnElement="Gw_Accept" isMarkerVisible="true">
+        <dc:Bounds x="1516" y="640" width="44" height="44" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1508" y="616" width="60" height="18" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_MergeRetry_di" bpmnElement="Gw_MergeRetry" isMarkerVisible="true">
+        <dc:Bounds x="1374" y="738" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_MergeCourier_di" bpmnElement="Gw_MergeCourier" isMarkerVisible="true">
+        <dc:Bounds x="1586" y="640" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Gw_AndJoin_di" bpmnElement="Gw_AndJoin">
+        <dc:Bounds x="1656" y="640" width="44" height="44" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Pickup_di" bpmnElement="Task_Pickup">
+        <dc:Bounds x="1726" y="622" width="128" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Task_Deliver_di" bpmnElement="Task_Deliver">
+        <dc:Bounds x="1936" y="622" width="128" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F_1_di" bpmnElement="F_1">
+        <di:waypoint x="212" y="193" />
+        <di:waypoint x="248" y="193" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_2_di" bpmnElement="F_2">
+        <di:waypoint x="380" y="193" />
+        <di:waypoint x="404" y="193" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_3_di" bpmnElement="F_3">
+        <di:waypoint x="426" y="215" />
+        <di:waypoint x="426" y="295" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="432" y="236" width="26" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_3t_di" bpmnElement="F_3t">
+        <di:waypoint x="292" y="251" />
+        <di:waypoint x="292" y="317" />
+        <di:waypoint x="404" y="317" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_4a_di" bpmnElement="F_4a">
+        <di:waypoint x="448" y="317" />
+        <di:waypoint x="472" y="317" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_4b_di" bpmnElement="F_4b">
+        <di:waypoint x="588" y="317" />
+        <di:waypoint x="634" y="317" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_5_di" bpmnElement="F_5">
+        <di:waypoint x="448" y="193" />
+        <di:waypoint x="756" y="193" />
+        <di:waypoint x="756" y="384" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="466" y="174" width="22" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_6_di" bpmnElement="F_6">
+        <di:waypoint x="814" y="424" />
+        <di:waypoint x="834" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_7_di" bpmnElement="F_7">
+        <di:waypoint x="856" y="402" />
+        <di:waypoint x="856" y="193" />
+        <di:waypoint x="880" y="193" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_8_di" bpmnElement="F_8">
+        <di:waypoint x="1008" y="193" />
+        <di:waypoint x="1614" y="193" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_22_di" bpmnElement="F_22">
+        <di:waypoint x="1678" y="233" />
+        <di:waypoint x="1678" y="640" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_9_di" bpmnElement="F_9">
+        <di:waypoint x="878" y="424" />
+        <di:waypoint x="896" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_10_di" bpmnElement="F_10">
+        <di:waypoint x="940" y="424" />
+        <di:waypoint x="960" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_11_di" bpmnElement="F_11">
+        <di:waypoint x="996" y="424" />
+        <di:waypoint x="1014" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_12_di" bpmnElement="F_12">
+        <di:waypoint x="1158" y="424" />
+        <di:waypoint x="1178" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_13_di" bpmnElement="F_13">
+        <di:waypoint x="1200" y="446" />
+        <di:waypoint x="1200" y="488" />
+        <di:waypoint x="1176" y="488" />
+        <di:waypoint x="1176" y="504" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1206" y="464" width="26" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_14_di" bpmnElement="F_14">
+        <di:waypoint x="1240" y="542" />
+        <di:waypoint x="1261" y="542" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_15a_di" bpmnElement="F_15a">
+        <di:waypoint x="1283" y="520" />
+        <di:waypoint x="1283" y="354" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1289" y="464" width="26" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_15b_di" bpmnElement="F_15b">
+        <di:waypoint x="1342" y="317" />
+        <di:waypoint x="1366" y="317" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_15c_di" bpmnElement="F_15c">
+        <di:waypoint x="1490" y="317" />
+        <di:waypoint x="1534" y="317" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_16_di" bpmnElement="F_16">
+        <di:waypoint x="1283" y="564" />
+        <di:waypoint x="1283" y="610" />
+        <di:waypoint x="1608" y="610" />
+        <di:waypoint x="1608" y="640" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1289" y="574" width="22" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_17_di" bpmnElement="F_17">
+        <di:waypoint x="1222" y="424" />
+        <di:waypoint x="1366" y="424" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1232" y="405" width="22" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_18_di" bpmnElement="F_18">
+        <di:waypoint x="1428" y="464" />
+        <di:waypoint x="1428" y="622" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_18b_di" bpmnElement="F_18b">
+        <di:waypoint x="1494" y="662" />
+        <di:waypoint x="1516" y="662" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_19a_di" bpmnElement="F_19a">
+        <di:waypoint x="1538" y="684" />
+        <di:waypoint x="1538" y="760" />
+        <di:waypoint x="1418" y="760" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1544" y="696" width="26" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_19t_di" bpmnElement="F_19t">
+        <di:waypoint x="1396" y="720" />
+        <di:waypoint x="1396" y="738" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_19b_di" bpmnElement="F_19b">
+        <di:waypoint x="1374" y="760" />
+        <di:waypoint x="918" y="760" />
+        <di:waypoint x="918" y="446" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_20_di" bpmnElement="F_20">
+        <di:waypoint x="1560" y="662" />
+        <di:waypoint x="1586" y="662" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1562" y="642" width="22" height="16" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_21_di" bpmnElement="F_21">
+        <di:waypoint x="1630" y="662" />
+        <di:waypoint x="1656" y="662" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_23_di" bpmnElement="F_23">
+        <di:waypoint x="1700" y="662" />
+        <di:waypoint x="1726" y="662" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_24_di" bpmnElement="F_24">
+        <di:waypoint x="1854" y="662" />
+        <di:waypoint x="1906" y="662" />
+        <di:waypoint x="1906" y="464" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_25_di" bpmnElement="F_25">
+        <di:waypoint x="1972" y="424" />
+        <di:waypoint x="2000" y="424" />
+        <di:waypoint x="2000" y="622" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_26_di" bpmnElement="F_26">
+        <di:waypoint x="2064" y="662" />
+        <di:waypoint x="2126" y="662" />
+        <di:waypoint x="2126" y="464" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_27_di" bpmnElement="F_27">
+        <di:waypoint x="2194" y="424" />
+        <di:waypoint x="2244" y="424" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF_Order_di" bpmnElement="MF_Order">
+        <di:waypoint x="194" y="74" />
+        <di:waypoint x="194" y="175" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="200" y="94" width="136" height="18" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF_Cancel_di" bpmnElement="MF_Cancel">
+        <di:waypoint x="652" y="299" />
+        <di:waypoint x="652" y="74" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="658" y="94" width="136" height="18" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF_CancelOp_di" bpmnElement="MF_CancelOp">
+        <di:waypoint x="1428" y="280" />
+        <di:waypoint x="1428" y="74" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1434" y="94" width="136" height="18" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF_Status_di" bpmnElement="MF_Status">
+        <di:waypoint x="1906" y="384" />
+        <di:waypoint x="1906" y="74" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1912" y="94" width="146" height="18" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF_Delivered_di" bpmnElement="MF_Delivered">
+        <di:waypoint x="2262" y="406" />
+        <di:waypoint x="2262" y="74" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="2114" y="94" width="142" height="18" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
