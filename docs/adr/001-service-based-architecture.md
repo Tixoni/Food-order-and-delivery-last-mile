@@ -9,7 +9,7 @@
 
 ## Решение
 
-1. Использовать стиль **сервисной архитектуры укрупнённой гранулярности** (*service-based architecture*) с изоляцией данных *Database per Service* (четыре логические БД `catalog_db`, `order_db`, `payment_db`, `delivery_db` в PostgreSQL 16 / PostGIS 3.4).
+1. Использовать стиль **сервисной архитектуры укрупнённой гранулярности** (_service-based architecture_) с изоляцией данных _Database per Service_ (четыре логические БД `catalog_db`, `order_db`, `payment_db`, `delivery_db` в PostgreSQL 16 / PostGIS 3.4).
 2. Зафиксировать неизменный внешний контракт для сервисов `delivery` и `payment`:
    - **`delivery` (порт 3004):** 15 HTTP-маршрутов (включая `/health`, `/ready`, `/metrics`), JSON camelCase, коды ошибок `409`/`422`, топик Kafka `delivery.events` (`CourierAssigned`, `CourierAccepted`, `CourierNotFound`, `OrderPickedUp`, `DeliveryCompleted`), кэш/PubSub Redis (`courier:loc:{id}`, канал `ws:order:{orderId}`), HTTP API маршрутизатора OSRM за размыкателем цепи.
    - **`payment` (порт 3003):** 8 HTTP-маршрутов (`authorize`, `capture`, `void`, `refund`, история по `orderId`, `/health`, `/ready`, `/metrics`), заголовок `Idempotency-Key`, топик Kafka `payment.events` (`PaymentAuthorized`, `PaymentCaptured`, `PaymentVoided`, `PaymentRefunded`, `PaymentFailed`), интеграция с выделенным контейнером `infra/provider-emulator`.

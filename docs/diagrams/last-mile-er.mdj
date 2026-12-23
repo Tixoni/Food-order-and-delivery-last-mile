@@ -1,7 +1,7 @@
 {
   "_type": "Project",
   "_id": "LM_ERD_00001",
-  "name": "LastMile_ER_Model",
+  "name": "LastMile_ER_Models",
   "ownedElements": [
     {
       "_type": "ERDDataModel",
@@ -9,7 +9,7 @@
       "_parent": {
         "$ref": "LM_ERD_00001"
       },
-      "name": "delivery_db",
+      "name": "Логическая модель данных (3НФ)",
       "ownedElements": [
         {
           "_type": "ERDDiagram",
@@ -17,7 +17,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "Логическая модель данных delivery_db",
+          "name": "Логическая модель данных предметной области (3НФ, IE)",
           "defaultDiagram": true,
           "ownedViews": [
             {
@@ -29,13 +29,13 @@
               "model": {
                 "$ref": "LM_ERD_00004"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#edf7ed",
               "lineColor": "#2e7d32",
-              "left": 30,
-              "top": 30,
-              "width": 250,
-              "height": 104,
+              "left": 24,
+              "top": 24,
+              "width": 346,
+              "height": 110,
               "autoResize": true
             },
             {
@@ -47,13 +47,13 @@
               "model": {
                 "$ref": "LM_ERD_00009"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#edf7ed",
               "lineColor": "#2e7d32",
-              "left": 30,
-              "top": 170,
-              "width": 250,
-              "height": 124,
+              "left": 24,
+              "top": 184,
+              "width": 346,
+              "height": 132,
               "autoResize": true
             },
             {
@@ -65,13 +65,13 @@
               "model": {
                 "$ref": "LM_ERD_00015"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#eef5fd",
               "lineColor": "#2b5b84",
-              "left": 30,
-              "top": 335,
-              "width": 250,
-              "height": 124,
+              "left": 24,
+              "top": 384,
+              "width": 346,
+              "height": 132,
               "autoResize": true
             },
             {
@@ -83,13 +83,13 @@
               "model": {
                 "$ref": "LM_ERD_00021"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#eef5fd",
               "lineColor": "#2b5b84",
-              "left": 30,
-              "top": 500,
-              "width": 250,
-              "height": 164,
+              "left": 24,
+              "top": 584,
+              "width": 346,
+              "height": 176,
               "autoResize": true
             },
             {
@@ -101,12 +101,12 @@
               "model": {
                 "$ref": "LM_ERD_00029"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#eef5fd",
               "lineColor": "#2b5b84",
-              "left": 385,
-              "top": 30,
-              "width": 270,
+              "left": 520,
+              "top": 24,
+              "width": 368,
               "height": 198,
               "autoResize": true
             },
@@ -119,13 +119,13 @@
               "model": {
                 "$ref": "LM_ERD_00038"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#edf7ed",
               "lineColor": "#2e7d32",
-              "left": 385,
-              "top": 275,
-              "width": 270,
-              "height": 86,
+              "left": 520,
+              "top": 284,
+              "width": 368,
+              "height": 88,
               "autoResize": true
             },
             {
@@ -137,13 +137,13 @@
               "model": {
                 "$ref": "LM_ERD_00042"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#f5f0ff",
               "lineColor": "#5b4a8a",
-              "left": 385,
-              "top": 455,
-              "width": 270,
-              "height": 206,
+              "left": 520,
+              "top": 462,
+              "width": 368,
+              "height": 220,
               "autoResize": true
             },
             {
@@ -155,67 +155,67 @@
               "model": {
                 "$ref": "LM_ERD_00052"
               },
-              "font": "Arial;12;0",
-              "fillColor": "#edf7ed",
-              "lineColor": "#2e7d32",
-              "left": 815,
-              "top": 30,
-              "width": 300,
-              "height": 164,
-              "autoResize": true
-            },
-            {
-              "_type": "ERDEntityView",
-              "_id": "LM_ERD_00061",
-              "_parent": {
-                "$ref": "LM_ERD_00003"
-              },
-              "model": {
-                "$ref": "LM_ERD_00060"
-              },
-              "font": "Arial;12;0",
-              "fillColor": "#edf7ed",
-              "lineColor": "#2e7d32",
-              "left": 815,
-              "top": 235,
-              "width": 300,
-              "height": 184,
-              "autoResize": true
-            },
-            {
-              "_type": "ERDEntityView",
-              "_id": "LM_ERD_00070",
-              "_parent": {
-                "$ref": "LM_ERD_00003"
-              },
-              "model": {
-                "$ref": "LM_ERD_00069"
-              },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
               "fillColor": "#f5f0ff",
               "lineColor": "#5b4a8a",
-              "left": 815,
-              "top": 460,
-              "width": 300,
-              "height": 266,
+              "left": 520,
+              "top": 754,
+              "width": 368,
+              "height": 132,
               "autoResize": true
             },
             {
               "_type": "ERDEntityView",
-              "_id": "LM_ERD_00083",
+              "_id": "LM_ERD_00059",
               "_parent": {
                 "$ref": "LM_ERD_00003"
               },
               "model": {
-                "$ref": "LM_ERD_00082"
+                "$ref": "LM_ERD_00058"
               },
-              "font": "Arial;12;0",
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 1092,
+              "top": 24,
+              "width": 400,
+              "height": 176,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00067",
+              "_parent": {
+                "$ref": "LM_ERD_00003"
+              },
+              "model": {
+                "$ref": "LM_ERD_00066"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 1092,
+              "top": 268,
+              "width": 400,
+              "height": 198,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00076",
+              "_parent": {
+                "$ref": "LM_ERD_00003"
+              },
+              "model": {
+                "$ref": "LM_ERD_00075"
+              },
+              "font": "Arial;14;0",
               "fillColor": "#f5f0ff",
               "lineColor": "#5b4a8a",
-              "left": 385,
-              "top": 710,
-              "width": 270,
-              "height": 124,
+              "left": 1092,
+              "top": 544,
+              "width": 400,
+              "height": 286,
               "autoResize": true
             },
             {
@@ -227,8 +227,8 @@
               "model": {
                 "$ref": "LM_ERD_00088"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00005"
               },
@@ -236,7 +236,7 @@
                 "$ref": "LM_ERD_00030"
               },
               "lineStyle": 0,
-              "points": "280:82;385:82"
+              "points": "370:78;520:78"
             },
             {
               "_type": "ERDRelationshipView",
@@ -247,8 +247,8 @@
               "model": {
                 "$ref": "LM_ERD_00092"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00010"
               },
@@ -256,7 +256,7 @@
                 "$ref": "LM_ERD_00039"
               },
               "lineStyle": 0,
-              "points": "280:232;350:232;350:318;385:318"
+              "points": "370:250;470:250;470:328;520:328"
             },
             {
               "_type": "ERDRelationshipView",
@@ -267,8 +267,8 @@
               "model": {
                 "$ref": "LM_ERD_00096"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00030"
               },
@@ -276,7 +276,7 @@
                 "$ref": "LM_ERD_00039"
               },
               "lineStyle": 0,
-              "points": "520:228;520:275"
+              "points": "704:222;704:284"
             },
             {
               "_type": "ERDRelationshipView",
@@ -287,8 +287,8 @@
               "model": {
                 "$ref": "LM_ERD_00100"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00030"
               },
@@ -296,7 +296,7 @@
                 "$ref": "LM_ERD_00016"
               },
               "lineStyle": 0,
-              "points": "385:148;324:148;324:397;280:397"
+              "points": "520:148;434:148;434:450;370:450"
             },
             {
               "_type": "ERDRelationshipView",
@@ -307,8 +307,8 @@
               "model": {
                 "$ref": "LM_ERD_00104"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00030"
               },
@@ -316,7 +316,7 @@
                 "$ref": "LM_ERD_00022"
               },
               "lineStyle": 0,
-              "points": "385:178;300:178;300:582;280:582"
+              "points": "520:184;402:184;402:672;370:672"
             },
             {
               "_type": "ERDRelationshipView",
@@ -327,8 +327,8 @@
               "model": {
                 "$ref": "LM_ERD_00108"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00030"
               },
@@ -336,7 +336,7 @@
                 "$ref": "LM_ERD_00043"
               },
               "lineStyle": 0,
-              "points": "655:198;695:198;695:515;655:515"
+              "points": "888:198;944:198;944:520;888:520"
             },
             {
               "_type": "ERDRelationshipView",
@@ -347,16 +347,16 @@
               "model": {
                 "$ref": "LM_ERD_00112"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00030"
               },
               "head": {
-                "$ref": "LM_ERD_00070"
+                "$ref": "LM_ERD_00076"
               },
               "lineStyle": 0,
-              "points": "655:162;735:162;735:505;815:505"
+              "points": "888:152;1018:152;1018:596;1092:596"
             },
             {
               "_type": "ERDRelationshipView",
@@ -367,16 +367,16 @@
               "model": {
                 "$ref": "LM_ERD_00116"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
                 "$ref": "LM_ERD_00030"
               },
               "head": {
-                "$ref": "LM_ERD_00053"
+                "$ref": "LM_ERD_00059"
               },
               "lineStyle": 0,
-              "points": "655:108;815:108"
+              "points": "888:96;1092:96"
             },
             {
               "_type": "ERDRelationshipView",
@@ -387,16 +387,16 @@
               "model": {
                 "$ref": "LM_ERD_00120"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
-                "$ref": "LM_ERD_00053"
+                "$ref": "LM_ERD_00059"
               },
               "head": {
-                "$ref": "LM_ERD_00061"
+                "$ref": "LM_ERD_00067"
               },
               "lineStyle": 0,
-              "points": "965:194;965:235"
+              "points": "1292:200;1292:268"
             },
             {
               "_type": "ERDRelationshipView",
@@ -407,16 +407,16 @@
               "model": {
                 "$ref": "LM_ERD_00124"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
-                "$ref": "LM_ERD_00070"
+                "$ref": "LM_ERD_00076"
               },
               "head": {
-                "$ref": "LM_ERD_00061"
+                "$ref": "LM_ERD_00067"
               },
               "lineStyle": 0,
-              "points": "965:460;965:419"
+              "points": "1292:544;1292:466"
             },
             {
               "_type": "ERDRelationshipView",
@@ -427,16 +427,16 @@
               "model": {
                 "$ref": "LM_ERD_00128"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
-                "$ref": "LM_ERD_00070"
+                "$ref": "LM_ERD_00076"
               },
               "head": {
                 "$ref": "LM_ERD_00043"
               },
               "lineStyle": 0,
-              "points": "815:590;655:590"
+              "points": "1092:648;888:648"
             },
             {
               "_type": "ERDRelationshipView",
@@ -447,16 +447,16 @@
               "model": {
                 "$ref": "LM_ERD_00132"
               },
-              "font": "Arial;12;0",
-              "lineColor": "#333333",
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
               "tail": {
-                "$ref": "LM_ERD_00070"
+                "$ref": "LM_ERD_00076"
               },
               "head": {
-                "$ref": "LM_ERD_00083"
+                "$ref": "LM_ERD_00053"
               },
               "lineStyle": 0,
-              "points": "815:700;735:700;735:772;655:772"
+              "points": "1092:796;990:796;990:820;888:820"
             }
           ]
         },
@@ -466,7 +466,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "vehicle_types",
+          "name": "Тип транспорта",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -474,8 +474,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00004"
               },
-              "name": "code",
-              "type": "VARCHAR(16)",
+              "name": "Код транспорта",
+              "type": "Код",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -487,8 +487,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00004"
               },
-              "name": "speed_kmh",
-              "type": "NUMERIC(5,2)",
+              "name": "Средняя скорость (км/ч)",
+              "type": "Число",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -500,8 +500,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00004"
               },
-              "name": "capacity",
-              "type": "SMALLINT",
+              "name": "Вместимость (мест)",
+              "type": "Целое",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -515,7 +515,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00004"
               },
-              "name": "RESTRICT",
+              "name": "использует",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -548,7 +548,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "zones",
+          "name": "Геозона",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -556,8 +556,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00009"
               },
-              "name": "id",
-              "type": "UUID",
+              "name": "Идентификатор зоны",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -569,8 +569,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00009"
               },
-              "name": "name",
-              "type": "VARCHAR(100)",
+              "name": "Название зоны",
+              "type": "Строка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": true,
@@ -582,8 +582,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00009"
               },
-              "name": "area",
-              "type": "GEOGRAPHY(Polygon)",
+              "name": "Граница зоны",
+              "type": "Полигон",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -595,8 +595,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00009"
               },
-              "name": "created_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Дата создания",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -610,7 +610,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00009"
               },
-              "name": "",
+              "name": "включает",
               "identifying": true,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -643,7 +643,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "courier_shifts",
+          "name": "Рабочая смена",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -651,8 +651,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00015"
               },
-              "name": "id",
-              "type": "UUID",
+              "name": "Идентификатор смены",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -664,8 +664,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00015"
               },
-              "name": "courier_id",
-              "type": "UUID",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": true,
               "unique": false,
@@ -677,8 +677,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00015"
               },
-              "name": "started_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Начало смены",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -690,8 +690,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00015"
               },
-              "name": "ended_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Окончание смены",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -706,7 +706,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "courier_locations",
+          "name": "Отметка геопозиции",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -714,8 +714,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00021"
               },
-              "name": "id",
-              "type": "BIGSERIAL",
+              "name": "Идентификатор отметки",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -727,8 +727,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00021"
               },
-              "name": "courier_id",
-              "type": "UUID",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": true,
               "unique": false,
@@ -740,8 +740,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00021"
               },
-              "name": "location",
-              "type": "GEOGRAPHY(Point)",
+              "name": "Координаты",
+              "type": "Точка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -753,8 +753,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00021"
               },
-              "name": "speed",
-              "type": "NUMERIC(6,2)",
+              "name": "Скорость движения",
+              "type": "Число",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -766,8 +766,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00021"
               },
-              "name": "accuracy",
-              "type": "NUMERIC(6,2)",
+              "name": "Точность (м)",
+              "type": "Число",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -779,8 +779,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00021"
               },
-              "name": "recorded_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Время фиксации",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -795,7 +795,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "couriers",
+          "name": "Курьер",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -803,8 +803,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "id",
-              "type": "UUID",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -816,8 +816,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "user_id",
-              "type": "UUID",
+              "name": "Внешн. учётная запись",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": false,
               "unique": true,
@@ -829,8 +829,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "full_name",
-              "type": "VARCHAR(200)",
+              "name": "ФИО курьера",
+              "type": "Строка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -842,8 +842,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "vehicle_type",
-              "type": "VARCHAR(16)",
+              "name": "Код транспорта",
+              "type": "Код",
               "primaryKey": false,
               "foreignKey": true,
               "unique": false,
@@ -855,8 +855,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "status",
-              "type": "VARCHAR(16)",
+              "name": "Статус занятости",
+              "type": "Строка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -868,8 +868,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "last_location",
-              "type": "GEOGRAPHY(Point)",
+              "name": "Последняя позиция",
+              "type": "Точка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -881,8 +881,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "is_active",
-              "type": "BOOLEAN",
+              "name": "Признак активности",
+              "type": "Флаг",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -896,7 +896,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "",
+              "name": "работает в",
               "identifying": true,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -927,7 +927,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "",
+              "name": "открывает",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -958,7 +958,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "",
+              "name": "передаёт",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -989,7 +989,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "",
+              "name": "получает",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1020,7 +1020,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "назначен",
+              "name": "выполняет",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1040,7 +1040,7 @@
                   "$ref": "LM_ERD_00112"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00069"
+                  "$ref": "LM_ERD_00075"
                 },
                 "cardinality": "0..*"
               }
@@ -1051,7 +1051,7 @@
               "_parent": {
                 "$ref": "LM_ERD_00029"
               },
-              "name": "≤1 ACTIVE",
+              "name": "выполняет маршрут",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1071,7 +1071,7 @@
                   "$ref": "LM_ERD_00116"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00052"
+                  "$ref": "LM_ERD_00058"
                 },
                 "cardinality": "0..*"
               }
@@ -1084,7 +1084,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "courier_zones",
+          "name": "Зона курьера",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -1092,8 +1092,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00038"
               },
-              "name": "courier_id",
-              "type": "UUID",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": true,
               "unique": false,
@@ -1105,8 +1105,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00038"
               },
-              "name": "zone_id",
-              "type": "UUID",
+              "name": "Идентификатор зоны",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": true,
               "unique": false,
@@ -1121,7 +1121,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "delivery_assignments",
+          "name": "Предложение курьеру",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -1129,8 +1129,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "id",
-              "type": "UUID",
+              "name": "Идентификатор предложения",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -1142,8 +1142,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "delivery_id",
-              "type": "UUID",
+              "name": "Идентификатор доставки",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": true,
               "unique": false,
@@ -1155,8 +1155,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "courier_id",
-              "type": "UUID",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": true,
               "unique": false,
@@ -1168,11 +1168,11 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "sequence",
-              "type": "SMALLINT",
+              "name": "Номер попытки",
+              "type": "Целое",
               "primaryKey": false,
               "foreignKey": false,
-              "unique": false,
+              "unique": true,
               "nullable": false
             },
             {
@@ -1181,8 +1181,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "offered_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Время отправки",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1194,8 +1194,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "expires_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Срок отклика",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1207,8 +1207,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "responded_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Время ответа",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1220,8 +1220,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00042"
               },
-              "name": "response",
-              "type": "VARCHAR(16)",
+              "name": "Исход предложения",
+              "type": "Строка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1236,7 +1236,7 @@
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "routes",
+          "name": "Дорожный трек",
           "columns": [
             {
               "_type": "ERDColumn",
@@ -1244,10 +1244,10 @@
               "_parent": {
                 "$ref": "LM_ERD_00052"
               },
-              "name": "id",
-              "type": "UUID",
+              "name": "Идентификатор доставки",
+              "type": "Идент.",
               "primaryKey": true,
-              "foreignKey": false,
+              "foreignKey": true,
               "unique": false,
               "nullable": false
             },
@@ -1257,10 +1257,10 @@
               "_parent": {
                 "$ref": "LM_ERD_00052"
               },
-              "name": "courier_id",
-              "type": "UUID",
+              "name": "Дистанция по дорогам (м)",
+              "type": "Целое",
               "primaryKey": false,
-              "foreignKey": true,
+              "foreignKey": false,
               "unique": false,
               "nullable": false
             },
@@ -1270,8 +1270,8 @@
               "_parent": {
                 "$ref": "LM_ERD_00052"
               },
-              "name": "status",
-              "type": "VARCHAR(16)",
+              "name": "Геометрия маршрута",
+              "type": "Линия",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1283,21 +1283,58 @@
               "_parent": {
                 "$ref": "LM_ERD_00052"
               },
-              "name": "planned_distance_m",
-              "type": "INTEGER",
+              "name": "Время расчёта",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
-              "nullable": true
+              "nullable": false
+            }
+          ],
+          "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00058",
+          "_parent": {
+            "$ref": "LM_ERD_00002"
+          },
+          "name": "Пакетный маршрут",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00060",
+              "_parent": {
+                "$ref": "LM_ERD_00058"
+              },
+              "name": "Идентификатор маршрута",
+              "type": "Идент.",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00058",
+              "_id": "LM_ERD_00061",
               "_parent": {
-                "$ref": "LM_ERD_00052"
+                "$ref": "LM_ERD_00058"
               },
-              "name": "strategy",
-              "type": "VARCHAR(16)",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00062",
+              "_parent": {
+                "$ref": "LM_ERD_00058"
+              },
+              "name": "Статус маршрута",
+              "type": "Строка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1305,12 +1342,38 @@
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00059",
+              "_id": "LM_ERD_00063",
               "_parent": {
-                "$ref": "LM_ERD_00052"
+                "$ref": "LM_ERD_00058"
               },
-              "name": "planned_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Плановая дистанция (м)",
+              "type": "Целое",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00064",
+              "_parent": {
+                "$ref": "LM_ERD_00058"
+              },
+              "name": "Стратегия построения",
+              "type": "Строка",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00065",
+              "_parent": {
+                "$ref": "LM_ERD_00058"
+              },
+              "name": "Время планирования",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1322,9 +1385,9 @@
               "_type": "ERDRelationship",
               "_id": "LM_ERD_00120",
               "_parent": {
-                "$ref": "LM_ERD_00052"
+                "$ref": "LM_ERD_00058"
               },
-              "name": "по порядку",
+              "name": "содержит",
               "identifying": true,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1333,7 +1396,7 @@
                   "$ref": "LM_ERD_00120"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00052"
+                  "$ref": "LM_ERD_00058"
                 },
                 "cardinality": "1"
               },
@@ -1344,7 +1407,7 @@
                   "$ref": "LM_ERD_00120"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00060"
+                  "$ref": "LM_ERD_00066"
                 },
                 "cardinality": "0..*"
               }
@@ -1353,98 +1416,98 @@
         },
         {
           "_type": "ERDEntity",
-          "_id": "LM_ERD_00060",
+          "_id": "LM_ERD_00066",
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "route_stops",
+          "name": "Остановка маршрута",
           "columns": [
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00062",
-              "_parent": {
-                "$ref": "LM_ERD_00060"
-              },
-              "name": "route_id",
-              "type": "UUID",
-              "primaryKey": true,
-              "foreignKey": true,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00063",
-              "_parent": {
-                "$ref": "LM_ERD_00060"
-              },
-              "name": "position",
-              "type": "SMALLINT",
-              "primaryKey": true,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00064",
-              "_parent": {
-                "$ref": "LM_ERD_00060"
-              },
-              "name": "delivery_id",
-              "type": "UUID",
-              "primaryKey": false,
-              "foreignKey": true,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00065",
-              "_parent": {
-                "$ref": "LM_ERD_00060"
-              },
-              "name": "kind",
-              "type": "VARCHAR(8)",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00066",
-              "_parent": {
-                "$ref": "LM_ERD_00060"
-              },
-              "name": "planned_at",
-              "type": "TIMESTAMPTZ",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": true
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00067",
-              "_parent": {
-                "$ref": "LM_ERD_00060"
-              },
-              "name": "arrived_at",
-              "type": "TIMESTAMPTZ",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": true
-            },
             {
               "_type": "ERDColumn",
               "_id": "LM_ERD_00068",
               "_parent": {
-                "$ref": "LM_ERD_00060"
+                "$ref": "LM_ERD_00066"
               },
-              "name": "completed_at",
-              "type": "TIMESTAMPTZ",
+              "name": "Идентификатор маршрута",
+              "type": "Идент.",
+              "primaryKey": true,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00069",
+              "_parent": {
+                "$ref": "LM_ERD_00066"
+              },
+              "name": "Порядковый номер",
+              "type": "Целое",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00070",
+              "_parent": {
+                "$ref": "LM_ERD_00066"
+              },
+              "name": "Идентификатор доставки",
+              "type": "Идент.",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00071",
+              "_parent": {
+                "$ref": "LM_ERD_00066"
+              },
+              "name": "Тип (забор / вручение)",
+              "type": "Строка",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00072",
+              "_parent": {
+                "$ref": "LM_ERD_00066"
+              },
+              "name": "Плановое время",
+              "type": "Дата/время",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00073",
+              "_parent": {
+                "$ref": "LM_ERD_00066"
+              },
+              "name": "Время прибытия",
+              "type": "Дата/время",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00074",
+              "_parent": {
+                "$ref": "LM_ERD_00066"
+              },
+              "name": "Время завершения",
+              "type": "Дата/время",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1455,20 +1518,20 @@
         },
         {
           "_type": "ERDEntity",
-          "_id": "LM_ERD_00069",
+          "_id": "LM_ERD_00075",
           "_parent": {
             "$ref": "LM_ERD_00002"
           },
-          "name": "deliveries",
+          "name": "Заявка на доставку",
           "columns": [
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00071",
+              "_id": "LM_ERD_00077",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "id",
-              "type": "UUID",
+              "name": "Идентификатор доставки",
+              "type": "Идент.",
               "primaryKey": true,
               "foreignKey": false,
               "unique": false,
@@ -1476,25 +1539,25 @@
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00072",
+              "_id": "LM_ERD_00078",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "order_id",
-              "type": "UUID",
+              "name": "Внешн. заказ (order)",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": false,
-              "unique": false,
+              "unique": true,
               "nullable": false
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00073",
+              "_id": "LM_ERD_00079",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "courier_id",
-              "type": "UUID",
+              "name": "Идентификатор курьера",
+              "type": "Идент.",
               "primaryKey": false,
               "foreignKey": true,
               "unique": false,
@@ -1502,90 +1565,12 @@
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00074",
-              "_parent": {
-                "$ref": "LM_ERD_00069"
-              },
-              "name": "pickup_location",
-              "type": "GEOGRAPHY(Point)",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00075",
-              "_parent": {
-                "$ref": "LM_ERD_00069"
-              },
-              "name": "dropoff_location",
-              "type": "GEOGRAPHY(Point)",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00076",
-              "_parent": {
-                "$ref": "LM_ERD_00069"
-              },
-              "name": "status",
-              "type": "VARCHAR(16)",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": false
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00077",
-              "_parent": {
-                "$ref": "LM_ERD_00069"
-              },
-              "name": "ready_at",
-              "type": "TIMESTAMPTZ",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": true
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00078",
-              "_parent": {
-                "$ref": "LM_ERD_00069"
-              },
-              "name": "window_start",
-              "type": "TIMESTAMPTZ",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": true
-            },
-            {
-              "_type": "ERDColumn",
-              "_id": "LM_ERD_00079",
-              "_parent": {
-                "$ref": "LM_ERD_00069"
-              },
-              "name": "window_end",
-              "type": "TIMESTAMPTZ",
-              "primaryKey": false,
-              "foreignKey": false,
-              "unique": false,
-              "nullable": true
-            },
-            {
-              "_type": "ERDColumn",
               "_id": "LM_ERD_00080",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "size",
-              "type": "SMALLINT",
+              "name": "Точка забора (кухня)",
+              "type": "Точка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1595,10 +1580,88 @@
               "_type": "ERDColumn",
               "_id": "LM_ERD_00081",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "request_key",
-              "type": "VARCHAR(100)",
+              "name": "Точка вручения (клиент)",
+              "type": "Точка",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00082",
+              "_parent": {
+                "$ref": "LM_ERD_00075"
+              },
+              "name": "Статус доставки",
+              "type": "Строка",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00083",
+              "_parent": {
+                "$ref": "LM_ERD_00075"
+              },
+              "name": "Время готовности",
+              "type": "Дата/время",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00084",
+              "_parent": {
+                "$ref": "LM_ERD_00075"
+              },
+              "name": "Начало окна доставки",
+              "type": "Дата/время",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00085",
+              "_parent": {
+                "$ref": "LM_ERD_00075"
+              },
+              "name": "Конец окна доставки",
+              "type": "Дата/время",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00086",
+              "_parent": {
+                "$ref": "LM_ERD_00075"
+              },
+              "name": "Размер заказа (мест)",
+              "type": "Целое",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00087",
+              "_parent": {
+                "$ref": "LM_ERD_00075"
+              },
+              "name": "Ключ идемпотентности",
+              "type": "Строка",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1610,9 +1673,9 @@
               "_type": "ERDRelationship",
               "_id": "LM_ERD_00124",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "PICKUP < DROPOFF",
+              "name": "образует остановки",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1621,7 +1684,7 @@
                   "$ref": "LM_ERD_00124"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00069"
+                  "$ref": "LM_ERD_00075"
                 },
                 "cardinality": "1"
               },
@@ -1632,7 +1695,7 @@
                   "$ref": "LM_ERD_00124"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00060"
+                  "$ref": "LM_ERD_00066"
                 },
                 "cardinality": "0..*"
               }
@@ -1641,9 +1704,9 @@
               "_type": "ERDRelationship",
               "_id": "LM_ERD_00128",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "",
+              "name": "предлагается",
               "identifying": false,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1652,7 +1715,7 @@
                   "$ref": "LM_ERD_00128"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00069"
+                  "$ref": "LM_ERD_00075"
                 },
                 "cardinality": "1"
               },
@@ -1672,9 +1735,9 @@
               "_type": "ERDRelationship",
               "_id": "LM_ERD_00132",
               "_parent": {
-                "$ref": "LM_ERD_00069"
+                "$ref": "LM_ERD_00075"
               },
-              "name": "трек OSRM",
+              "name": "имеет трек",
               "identifying": true,
               "end1": {
                 "_type": "ERDRelationshipEnd",
@@ -1683,7 +1746,7 @@
                   "$ref": "LM_ERD_00132"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00069"
+                  "$ref": "LM_ERD_00075"
                 },
                 "cardinality": "1"
               },
@@ -1694,26 +1757,1288 @@
                   "$ref": "LM_ERD_00132"
                 },
                 "reference": {
-                  "$ref": "LM_ERD_00082"
+                  "$ref": "LM_ERD_00052"
                 },
                 "cardinality": "0..1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "ERDDataModel",
+      "_id": "LM_ERD_00136",
+      "_parent": {
+        "$ref": "LM_ERD_00001"
+      },
+      "name": "Физическая модель delivery_db (PostgreSQL 16 / PostGIS 3.4)",
+      "ownedElements": [
+        {
+          "_type": "ERDDiagram",
+          "_id": "LM_ERD_00137",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "Физическая модель данных delivery_db (PostgreSQL 16 / PostGIS 3.4)",
+          "defaultDiagram": false,
+          "ownedViews": [
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00139",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00138"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 24,
+              "top": 24,
+              "width": 358,
+              "height": 110,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00144",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00143"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 24,
+              "top": 182,
+              "width": 358,
+              "height": 132,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00150",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00149"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#eef5fd",
+              "lineColor": "#2b5b84",
+              "left": 24,
+              "top": 378,
+              "width": 358,
+              "height": 132,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00156",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00155"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#eef5fd",
+              "lineColor": "#2b5b84",
+              "left": 24,
+              "top": 574,
+              "width": 358,
+              "height": 176,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00164",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00163"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#eef5fd",
+              "lineColor": "#2b5b84",
+              "left": 536,
+              "top": 24,
+              "width": 388,
+              "height": 220,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00174",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00173"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 536,
+              "top": 304,
+              "width": 388,
+              "height": 88,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00178",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00177"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#f5f0ff",
+              "lineColor": "#5b4a8a",
+              "left": 536,
+              "top": 476,
+              "width": 388,
+              "height": 220,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00188",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00187"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#f5f0ff",
+              "lineColor": "#5b4a8a",
+              "left": 536,
+              "top": 774,
+              "width": 388,
+              "height": 132,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00194",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00193"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 1162,
+              "top": 24,
+              "width": 410,
+              "height": 176,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00202",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00201"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#edf7ed",
+              "lineColor": "#2e7d32",
+              "left": 1162,
+              "top": 268,
+              "width": 410,
+              "height": 198,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDEntityView",
+              "_id": "LM_ERD_00211",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00210"
+              },
+              "font": "Arial;14;0",
+              "fillColor": "#f5f0ff",
+              "lineColor": "#5b4a8a",
+              "left": 1162,
+              "top": 540,
+              "width": 410,
+              "height": 308,
+              "autoResize": true
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00227",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00224"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00139"
+              },
+              "head": {
+                "$ref": "LM_ERD_00164"
+              },
+              "lineStyle": 0,
+              "points": "382:78;536:78"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00231",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00228"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00144"
+              },
+              "head": {
+                "$ref": "LM_ERD_00174"
+              },
+              "lineStyle": 0,
+              "points": "382:248;484:248;484:348;536:348"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00235",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00232"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00164"
+              },
+              "head": {
+                "$ref": "LM_ERD_00174"
+              },
+              "lineStyle": 0,
+              "points": "730:244;730:304"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00239",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00236"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00164"
+              },
+              "head": {
+                "$ref": "LM_ERD_00150"
+              },
+              "lineStyle": 0,
+              "points": "536:152;446:152;446:444;382:444"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00243",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00240"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00164"
+              },
+              "head": {
+                "$ref": "LM_ERD_00156"
+              },
+              "lineStyle": 0,
+              "points": "536:192;412:192;412:662;382:662"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00247",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00244"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00164"
+              },
+              "head": {
+                "$ref": "LM_ERD_00178"
+              },
+              "lineStyle": 0,
+              "points": "924:224;968:224;968:532;924:532"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00251",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00248"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00164"
+              },
+              "head": {
+                "$ref": "LM_ERD_00211"
+              },
+              "lineStyle": 0,
+              "points": "924:144;1030:144;1030:586;1162:586"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00255",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00252"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00211"
+              },
+              "head": {
+                "$ref": "LM_ERD_00164"
+              },
+              "lineStyle": 0,
+              "points": "1162:628;1112:628;1112:184;924:184"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00259",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00256"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00164"
+              },
+              "head": {
+                "$ref": "LM_ERD_00194"
+              },
+              "lineStyle": 0,
+              "points": "924:92;1162:92"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00263",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00260"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00194"
+              },
+              "head": {
+                "$ref": "LM_ERD_00202"
+              },
+              "lineStyle": 0,
+              "points": "1367:200;1367:268"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00267",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00264"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00211"
+              },
+              "head": {
+                "$ref": "LM_ERD_00202"
+              },
+              "lineStyle": 0,
+              "points": "1367:540;1367:466"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00271",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00268"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00211"
+              },
+              "head": {
+                "$ref": "LM_ERD_00178"
+              },
+              "lineStyle": 0,
+              "points": "1162:668;924:668"
+            },
+            {
+              "_type": "ERDRelationshipView",
+              "_id": "LM_ERD_00275",
+              "_parent": {
+                "$ref": "LM_ERD_00137"
+              },
+              "model": {
+                "$ref": "LM_ERD_00272"
+              },
+              "font": "Arial;13;0",
+              "lineColor": "#1e293b",
+              "tail": {
+                "$ref": "LM_ERD_00211"
+              },
+              "head": {
+                "$ref": "LM_ERD_00188"
+              },
+              "lineStyle": 0,
+              "points": "1162:816;1043:816;1043:840;924:840"
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00138",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "vehicle_types",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00140",
+              "_parent": {
+                "$ref": "LM_ERD_00138"
+              },
+              "name": "code",
+              "type": "VARCHAR(16)",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00141",
+              "_parent": {
+                "$ref": "LM_ERD_00138"
+              },
+              "name": "speed_kmh",
+              "type": "NUMERIC(5,2)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00142",
+              "_parent": {
+                "$ref": "LM_ERD_00138"
+              },
+              "name": "capacity",
+              "type": "SMALLINT",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00224",
+              "_parent": {
+                "$ref": "LM_ERD_00138"
+              },
+              "name": "DELETE RESTRICT",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00225",
+                "_parent": {
+                  "$ref": "LM_ERD_00224"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00138"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00226",
+                "_parent": {
+                  "$ref": "LM_ERD_00224"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "0..*"
               }
             }
           ]
         },
         {
           "_type": "ERDEntity",
-          "_id": "LM_ERD_00082",
+          "_id": "LM_ERD_00143",
           "_parent": {
-            "$ref": "LM_ERD_00002"
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "zones",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00145",
+              "_parent": {
+                "$ref": "LM_ERD_00143"
+              },
+              "name": "id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00146",
+              "_parent": {
+                "$ref": "LM_ERD_00143"
+              },
+              "name": "name",
+              "type": "VARCHAR(100)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": true,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00147",
+              "_parent": {
+                "$ref": "LM_ERD_00143"
+              },
+              "name": "area",
+              "type": "GEOGRAPHY(Polygon,4326)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00148",
+              "_parent": {
+                "$ref": "LM_ERD_00143"
+              },
+              "name": "created_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00228",
+              "_parent": {
+                "$ref": "LM_ERD_00143"
+              },
+              "name": "CASCADE",
+              "identifying": true,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00229",
+                "_parent": {
+                  "$ref": "LM_ERD_00228"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00143"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00230",
+                "_parent": {
+                  "$ref": "LM_ERD_00228"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00173"
+                },
+                "cardinality": "0..*"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00149",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "courier_shifts",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00151",
+              "_parent": {
+                "$ref": "LM_ERD_00149"
+              },
+              "name": "id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00152",
+              "_parent": {
+                "$ref": "LM_ERD_00149"
+              },
+              "name": "courier_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00153",
+              "_parent": {
+                "$ref": "LM_ERD_00149"
+              },
+              "name": "started_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00154",
+              "_parent": {
+                "$ref": "LM_ERD_00149"
+              },
+              "name": "ended_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            }
+          ],
+          "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00155",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "courier_locations",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00157",
+              "_parent": {
+                "$ref": "LM_ERD_00155"
+              },
+              "name": "id",
+              "type": "BIGSERIAL",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00158",
+              "_parent": {
+                "$ref": "LM_ERD_00155"
+              },
+              "name": "courier_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00159",
+              "_parent": {
+                "$ref": "LM_ERD_00155"
+              },
+              "name": "location",
+              "type": "GEOGRAPHY(Point,4326)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00160",
+              "_parent": {
+                "$ref": "LM_ERD_00155"
+              },
+              "name": "speed",
+              "type": "NUMERIC(6,2)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00161",
+              "_parent": {
+                "$ref": "LM_ERD_00155"
+              },
+              "name": "accuracy",
+              "type": "NUMERIC(6,2)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00162",
+              "_parent": {
+                "$ref": "LM_ERD_00155"
+              },
+              "name": "recorded_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00163",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "couriers",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00165",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00166",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "user_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": true,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00167",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "full_name",
+              "type": "VARCHAR(200)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00168",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "vehicle_type",
+              "type": "VARCHAR(16)",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00169",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "status",
+              "type": "VARCHAR(16)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00170",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "current_delivery_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00171",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "last_location",
+              "type": "GEOGRAPHY(Point,4326)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00172",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "is_active",
+              "type": "BOOLEAN",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00232",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "CASCADE",
+              "identifying": true,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00233",
+                "_parent": {
+                  "$ref": "LM_ERD_00232"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00234",
+                "_parent": {
+                  "$ref": "LM_ERD_00232"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00173"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00236",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "≤1 open",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00237",
+                "_parent": {
+                  "$ref": "LM_ERD_00236"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00238",
+                "_parent": {
+                  "$ref": "LM_ERD_00236"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00149"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00240",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "GiST / DESC",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00241",
+                "_parent": {
+                  "$ref": "LM_ERD_00240"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00242",
+                "_parent": {
+                  "$ref": "LM_ERD_00240"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00155"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00244",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "CASCADE",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00245",
+                "_parent": {
+                  "$ref": "LM_ERD_00244"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00246",
+                "_parent": {
+                  "$ref": "LM_ERD_00244"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00177"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00248",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "courier_id (SET NULL)",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00249",
+                "_parent": {
+                  "$ref": "LM_ERD_00248"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "0..1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00250",
+                "_parent": {
+                  "$ref": "LM_ERD_00248"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00210"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00256",
+              "_parent": {
+                "$ref": "LM_ERD_00163"
+              },
+              "name": "ux_routes_active (≤1)",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00257",
+                "_parent": {
+                  "$ref": "LM_ERD_00256"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00258",
+                "_parent": {
+                  "$ref": "LM_ERD_00256"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00193"
+                },
+                "cardinality": "0..*"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00173",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "courier_zones",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00175",
+              "_parent": {
+                "$ref": "LM_ERD_00173"
+              },
+              "name": "courier_id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00176",
+              "_parent": {
+                "$ref": "LM_ERD_00173"
+              },
+              "name": "zone_id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00177",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "delivery_assignments",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00179",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00180",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "delivery_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00181",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "courier_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00182",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "sequence",
+              "type": "SMALLINT",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": true,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00183",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "offered_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00184",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "expires_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00185",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "responded_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00186",
+              "_parent": {
+                "$ref": "LM_ERD_00177"
+              },
+              "name": "response",
+              "type": "VARCHAR(16)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            }
+          ],
+          "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00187",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
           },
           "name": "delivery_routes",
           "columns": [
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00084",
+              "_id": "LM_ERD_00189",
               "_parent": {
-                "$ref": "LM_ERD_00082"
+                "$ref": "LM_ERD_00187"
               },
               "name": "delivery_id",
               "type": "UUID",
@@ -1724,9 +3049,9 @@
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00085",
+              "_id": "LM_ERD_00190",
               "_parent": {
-                "$ref": "LM_ERD_00082"
+                "$ref": "LM_ERD_00187"
               },
               "name": "distance_m",
               "type": "INTEGER",
@@ -1737,12 +3062,12 @@
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00086",
+              "_id": "LM_ERD_00191",
               "_parent": {
-                "$ref": "LM_ERD_00082"
+                "$ref": "LM_ERD_00187"
               },
               "name": "path",
-              "type": "GEOGRAPHY(LineString)",
+              "type": "GEOGRAPHY(LineString,4326)",
               "primaryKey": false,
               "foreignKey": false,
               "unique": false,
@@ -1750,9 +3075,9 @@
             },
             {
               "_type": "ERDColumn",
-              "_id": "LM_ERD_00087",
+              "_id": "LM_ERD_00192",
               "_parent": {
-                "$ref": "LM_ERD_00082"
+                "$ref": "LM_ERD_00187"
               },
               "name": "planned_at",
               "type": "TIMESTAMPTZ",
@@ -1763,6 +3088,521 @@
             }
           ],
           "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00193",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "routes",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00195",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00196",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "courier_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00197",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "status",
+              "type": "VARCHAR(16)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00198",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "planned_distance_m",
+              "type": "INTEGER",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00199",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "strategy",
+              "type": "VARCHAR(16)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00200",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "planned_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00260",
+              "_parent": {
+                "$ref": "LM_ERD_00193"
+              },
+              "name": "CASCADE",
+              "identifying": true,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00261",
+                "_parent": {
+                  "$ref": "LM_ERD_00260"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00193"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00262",
+                "_parent": {
+                  "$ref": "LM_ERD_00260"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00201"
+                },
+                "cardinality": "0..*"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00201",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "route_stops",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00203",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "route_id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00204",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "position",
+              "type": "SMALLINT",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00205",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "delivery_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00206",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "kind",
+              "type": "VARCHAR(8)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00207",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "planned_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00208",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "arrived_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00209",
+              "_parent": {
+                "$ref": "LM_ERD_00201"
+              },
+              "name": "completed_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            }
+          ],
+          "ownedElements": []
+        },
+        {
+          "_type": "ERDEntity",
+          "_id": "LM_ERD_00210",
+          "_parent": {
+            "$ref": "LM_ERD_00136"
+          },
+          "name": "deliveries",
+          "columns": [
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00212",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "id",
+              "type": "UUID",
+              "primaryKey": true,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00213",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "order_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": true,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00214",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "courier_id",
+              "type": "UUID",
+              "primaryKey": false,
+              "foreignKey": true,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00215",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "pickup_location",
+              "type": "GEOGRAPHY(Point,4326)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00216",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "dropoff_location",
+              "type": "GEOGRAPHY(Point,4326)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00217",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "status",
+              "type": "VARCHAR(16)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00218",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "ready_at",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00219",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "window_start",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00220",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "window_end",
+              "type": "TIMESTAMPTZ",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00221",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "size",
+              "type": "SMALLINT",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00222",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "request_key",
+              "type": "VARCHAR(100)",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": true
+            },
+            {
+              "_type": "ERDColumn",
+              "_id": "LM_ERD_00223",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "version",
+              "type": "INTEGER",
+              "primaryKey": false,
+              "foreignKey": false,
+              "unique": false,
+              "nullable": false
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00252",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "current_delivery_id",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00253",
+                "_parent": {
+                  "$ref": "LM_ERD_00252"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00210"
+                },
+                "cardinality": "0..1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00254",
+                "_parent": {
+                  "$ref": "LM_ERD_00252"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00163"
+                },
+                "cardinality": "0..1"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00264",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "trg: PICKUP < DROPOFF",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00265",
+                "_parent": {
+                  "$ref": "LM_ERD_00264"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00210"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00266",
+                "_parent": {
+                  "$ref": "LM_ERD_00264"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00201"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00268",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "ux_open (≤1)",
+              "identifying": false,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00269",
+                "_parent": {
+                  "$ref": "LM_ERD_00268"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00210"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00270",
+                "_parent": {
+                  "$ref": "LM_ERD_00268"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00177"
+                },
+                "cardinality": "0..*"
+              }
+            },
+            {
+              "_type": "ERDRelationship",
+              "_id": "LM_ERD_00272",
+              "_parent": {
+                "$ref": "LM_ERD_00210"
+              },
+              "name": "CASCADE (1:0..1)",
+              "identifying": true,
+              "end1": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00273",
+                "_parent": {
+                  "$ref": "LM_ERD_00272"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00210"
+                },
+                "cardinality": "1"
+              },
+              "end2": {
+                "_type": "ERDRelationshipEnd",
+                "_id": "LM_ERD_00274",
+                "_parent": {
+                  "$ref": "LM_ERD_00272"
+                },
+                "reference": {
+                  "$ref": "LM_ERD_00187"
+                },
+                "cardinality": "0..1"
+              }
+            }
+          ]
         }
       ]
     }

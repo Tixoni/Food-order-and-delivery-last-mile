@@ -45,7 +45,8 @@ export function KitchenPage() {
 
   // Новый заказ — заметно: счётчик в заголовке вкладки.
   useEffect(() => {
-    document.title = fresh.length > 0 ? `(${fresh.length}) Кухня — Последняя миля` : "Кухня — Последняя миля";
+    document.title =
+      fresh.length > 0 ? `(${fresh.length}) Кухня — Последняя миля` : "Кухня — Последняя миля";
     return () => {
       document.title = "Последняя миля — Курьерская доставка";
     };

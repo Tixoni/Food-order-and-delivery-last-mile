@@ -307,7 +307,9 @@ type Mutation {
   """
   cancelOrder(id: ID!, reason: String): Order!
 
-  """Отмена заказа оператором (ADM-3, ORD-6)"""
+  """
+  Отмена заказа оператором (ADM-3, ORD-6)
+  """
   cancelOrderByOperator(id: ID!, reason: String!, refundAmount: Int): Order!
 
   """
@@ -418,7 +420,9 @@ type OptionGroup {
   selectionType: SelectionType!
 }
 
-"""Заказ в очереди оператора"""
+"""
+Заказ в очереди оператора
+"""
 type OperatorOrder {
   attentionReason: String
   order: Order!
@@ -655,8 +659,16 @@ type Query {
   """
   order(id: ID!): Order!
 
-  """Поиск заказов и очередь оператора (ADM-3)"""
-  operatorOrders(attention: Boolean! = false, limit: Int! = 25, number: Int, offset: Int! = 0, status: String): [OperatorOrder!]!
+  """
+  Поиск заказов и очередь оператора (ADM-3)
+  """
+  operatorOrders(
+    attention: Boolean! = false
+    limit: Int! = 25
+    number: Int
+    offset: Int! = 0
+    status: String
+  ): [OperatorOrder!]!
 
   """
   Переходы статусов заказа

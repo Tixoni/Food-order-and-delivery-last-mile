@@ -5,3 +5,5 @@ coverage
 spikes/**/data
 *.osm.pbf
 package-lock.json
+docs/diagrams
+data/moscow_sample.json
